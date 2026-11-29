@@ -1,9 +1,9 @@
 {
-  "total_moved": 1674,
+  "total_moved": 1675,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
-    "The Economist Today": 363,
+    "The Economist Today": 364,
     "AI Automation Agency Hub (Skool)": 41,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -117,12 +117,6 @@
     "Fake A.A.R.P. membership pitch (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-21T19:50:20Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-11-21T20:20:24Z",
       "moved": 0,
@@ -2516,12 +2510,18 @@
       "moved": 1,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-11-29T12:55:43Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-11-29T12:25:37Z",
+  "last_run": "2026-11-29T12:55:43Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
+  "last_scanned": 2,
   "last_moved": 1
 }
