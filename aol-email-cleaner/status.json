@@ -1,10 +1,10 @@
 {
-  "total_moved": 1694,
+  "total_moved": 1696,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
     "The Economist Today": 367,
-    "AI Automation Agency Hub (Skool)": 41,
+    "AI Automation Agency Hub (Skool)": 42,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
     "YCharts": 28,
@@ -111,18 +111,12 @@
     "Pattern: sender name joins words with an underscore": 2,
     "Twisted Willow Wellness": 3,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 1,
-    "Envato Market": 1,
+    "Envato Market": 2,
     "Throwaway junk domains (Nov 27 batch)": 8,
     "Navien feedback survey (Birdeye)": 1,
     "Fake A.A.R.P. membership pitch (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-22T20:26:45Z",
-      "moved": 3,
-      "scanned": 5,
-      "ok": true
-    },
     {
       "t": "2026-11-22T20:27:04Z",
       "moved": 0,
@@ -2516,12 +2510,18 @@
       "moved": 0,
       "scanned": 1344,
       "ok": true
+    },
+    {
+      "t": "2026-11-30T13:02:21Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-11-30T12:31:54Z",
+  "last_run": "2026-11-30T13:02:21Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1344,
-  "last_moved": 0
+  "last_scanned": 4,
+  "last_moved": 2
 }
