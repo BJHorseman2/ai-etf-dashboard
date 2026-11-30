@@ -1,5 +1,5 @@
 {
-  "total_moved": 1701,
+  "total_moved": 1702,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
@@ -109,7 +109,7 @@
     "Pattern: sender name starts with a dot or dash": 9,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 20,
     "Pattern: sender name joins words with an underscore": 2,
-    "Twisted Willow Wellness": 4,
+    "Twisted Willow Wellness": 5,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 1,
     "Envato Market": 2,
     "Throwaway junk domains (Nov 27 batch)": 8,
@@ -117,12 +117,6 @@
     "Fake A.A.R.P. membership pitch (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-23T01:10:24Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-11-23T01:40:27Z",
       "moved": 0,
@@ -2516,12 +2510,18 @@
       "moved": 2,
       "scanned": 6,
       "ok": true
+    },
+    {
+      "t": "2026-11-30T16:03:04Z",
+      "moved": 1,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-11-30T15:32:55Z",
+  "last_run": "2026-11-30T16:03:04Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 6,
-  "last_moved": 2
+  "last_scanned": 4,
+  "last_moved": 1
 }
