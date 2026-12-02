@@ -1,5 +1,5 @@
 {
-  "total_moved": 1726,
+  "total_moved": 1727,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
@@ -46,7 +46,7 @@
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
-    "Personal - Loan spam (by name)": 2,
+    "Personal - Loan spam (by name)": 3,
     "Fake invoice scam (Philip M. Lawson)": 1,
     "MetalRoofing spam (by name)": 10,
     "ShopDirectly spam (Globe Life)": 3,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-24T18:53:03Z",
-      "moved": 0,
-      "scanned": 6,
-      "ok": true
-    },
     {
       "t": "2026-11-24T19:23:08Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 1,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-02T09:44:48Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-02T09:14:40Z",
+  "last_run": "2026-12-02T09:44:48Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 3,
+  "last_scanned": 1,
   "last_moved": 1
 }
