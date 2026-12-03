@@ -1,5 +1,5 @@
 {
-  "total_moved": 1743,
+  "total_moved": 1748,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
@@ -10,11 +10,11 @@
     "YCharts": 29,
     "Scott Galloway / Prof G Media": 14,
     "Rye Recreation (CommunityPass)": 99,
-    "StubHub events": 86,
+    "StubHub events": 88,
     "Discord": 49,
     "The Capitol Theatre": 5,
     "Yutori": 32,
-    "Acme Markets": 55,
+    "Acme Markets": 56,
     "Bloomingdale's Loyallist": 5,
     "SmartCartNow spam (LibertyRoofing, ReliefMD, ...)": 2,
     "Reddit": 39,
@@ -42,7 +42,7 @@
     "Fake State Farm (brand name from a non-State Farm domain)": 6,
     "BuyMoreStore spam (libertyroofing, ...)": 2,
     "Fake State Farm (dearhunk.com)": 1,
-    "Throwaway shop-domain spam (naming pattern)": 188,
+    "Throwaway shop-domain spam (naming pattern)": 189,
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
@@ -104,7 +104,7 @@
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 1,
     "Upwork": 12,
-    "Pattern: sender name ends in '..' or '!!'": 12,
+    "Pattern: sender name ends in '..' or '!!'": 13,
     "Pattern: sender name uses a zero in place of the letter O": 43,
     "Pattern: sender name starts with a dot or dash": 9,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 23,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-25T09:27:12Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-11-25T09:57:16Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-03T18:54:05Z",
+      "moved": 5,
+      "scanned": 1486,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-02T23:49:24Z",
+  "last_run": "2026-12-03T18:54:05Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 2,
-  "last_moved": 0
+  "last_scanned": 1486,
+  "last_moved": 5
 }
