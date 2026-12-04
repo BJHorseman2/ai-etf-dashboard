@@ -1,5 +1,5 @@
 {
-  "total_moved": 1755,
+  "total_moved": 1757,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
@@ -104,8 +104,8 @@
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 1,
     "Upwork": 12,
-    "Pattern: sender name ends in '..' or '!!'": 13,
-    "Pattern: sender name uses a zero in place of the letter O": 43,
+    "Pattern: sender name ends in '..' or '!!'": 14,
+    "Pattern: sender name uses a zero in place of the letter O": 44,
     "Pattern: sender name starts with a dot or dash": 9,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 23,
     "Pattern: sender name joins words with an underscore": 2,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-25T20:00:38Z",
-      "moved": 0,
-      "scanned": 3,
-      "ok": true
-    },
     {
       "t": "2026-11-25T20:30:42Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 1443,
       "ok": true
+    },
+    {
+      "t": "2026-12-04T05:26:59Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-04T04:56:40Z",
+  "last_run": "2026-12-04T05:26:59Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1443,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
