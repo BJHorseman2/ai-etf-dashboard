@@ -1,5 +1,5 @@
 {
-  "total_moved": 1761,
+  "total_moved": 1763,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
@@ -14,7 +14,7 @@
     "Discord": 49,
     "The Capitol Theatre": 5,
     "Yutori": 32,
-    "Acme Markets": 56,
+    "Acme Markets": 57,
     "Bloomingdale's Loyallist": 5,
     "SmartCartNow spam (LibertyRoofing, ReliefMD, ...)": 2,
     "Reddit": 39,
@@ -42,7 +42,7 @@
     "Fake State Farm (brand name from a non-State Farm domain)": 6,
     "BuyMoreStore spam (libertyroofing, ...)": 2,
     "Fake State Farm (dearhunk.com)": 1,
-    "Throwaway shop-domain spam (naming pattern)": 191,
+    "Throwaway shop-domain spam (naming pattern)": 192,
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-26T02:02:08Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-11-26T02:32:11Z",
       "moved": 0,
@@ -2517,9 +2511,15 @@
       "moved": 2,
       "scanned": 4,
       "ok": true
+    },
+    {
+      "t": "2026-12-04T11:28:50Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-04T10:58:41Z",
+  "last_run": "2026-12-04T11:28:50Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
