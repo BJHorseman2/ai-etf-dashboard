@@ -1,5 +1,5 @@
 {
-  "total_moved": 1782,
+  "total_moved": 1783,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
@@ -108,7 +108,7 @@
     "Pattern: sender name uses a zero in place of the letter O": 45,
     "Pattern: sender name starts with a dot or dash": 10,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 25,
-    "Pattern: sender name joins words with an underscore": 2,
+    "Pattern: sender name joins words with an underscore": 3,
     "Twisted Willow Wellness": 5,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 1,
     "Envato Market": 2,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-27T12:42:21Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-11-27T13:12:24Z",
       "moved": 2,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-05T22:08:08Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-05T21:38:04Z",
+  "last_run": "2026-12-05T22:08:08Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 1,
+  "last_moved": 1
 }
