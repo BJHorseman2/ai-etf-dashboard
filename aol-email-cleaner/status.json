@@ -1,9 +1,9 @@
 {
-  "total_moved": 1775,
+  "total_moved": 1777,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
-    "The Economist Today": 379,
+    "The Economist Today": 380,
     "AI Automation Agency Hub (Skool)": 42,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -103,7 +103,7 @@
     "Fake order receipt (Linda Palladino)": 1,
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 1,
-    "Upwork": 12,
+    "Upwork": 13,
     "Pattern: sender name ends in '..' or '!!'": 15,
     "Pattern: sender name uses a zero in place of the letter O": 45,
     "Pattern: sender name starts with a dot or dash": 10,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-27T02:09:16Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-11-27T02:39:20Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 1442,
       "ok": true
+    },
+    {
+      "t": "2026-12-05T11:35:26Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-05T11:05:01Z",
+  "last_run": "2026-12-05T11:35:26Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1442,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
