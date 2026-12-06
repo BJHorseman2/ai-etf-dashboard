@@ -1,5 +1,5 @@
 {
-  "total_moved": 1785,
+  "total_moved": 1786,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
@@ -83,7 +83,7 @@
     "hippodromesolute.de spam (1Step earn-money pitch)": 1,
     "GlobeLifeOffer spam (by name, 0-for-O folded)": 5,
     "everydaystylestore.com spam (Save Money with FBZ)": 27,
-    "\"Save Money with FBZ\" spam (by name, accent-proof)": 1,
+    "\"Save Money with FBZ\" spam (by name, accent-proof)": 2,
     "Fake Empire Today flooring (name from a non-Empire domain)": 8,
     "Fake Americor (name from a non-Americor domain)": 8,
     "shopwithtrust.info spam (Americor Financial)": 9,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-28T01:46:10Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-11-28T02:16:14Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-06T11:41:17Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-06T11:11:12Z",
+  "last_run": "2026-12-06T11:41:17Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 1,
+  "last_moved": 1
 }
