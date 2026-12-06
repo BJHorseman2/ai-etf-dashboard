@@ -1,9 +1,9 @@
 {
-  "total_moved": 1791,
+  "total_moved": 1792,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
-    "The Economist Today": 385,
+    "The Economist Today": 386,
     "AI Automation Agency Hub (Skool)": 42,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-28T10:18:01Z",
-      "moved": 1,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-11-28T10:18:24Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-06T19:43:36Z",
+      "moved": 1,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-06T19:13:32Z",
+  "last_run": "2026-12-06T19:43:36Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 1
 }
