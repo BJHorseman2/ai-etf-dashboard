@@ -1,9 +1,9 @@
 {
-  "total_moved": 1786,
+  "total_moved": 1788,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 110,
-    "The Economist Today": 383,
+    "The Economist Today": 384,
     "AI Automation Agency Hub (Skool)": 42,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -64,7 +64,7 @@
     "Fake GEICO (khxbutton.com)": 1,
     "Fake Paramount+ (oneplaceforshopping.in)": 1,
     "Fake Healthcare.com Medicare (pervasionradiate.com)": 1,
-    "Facebook notifications (all except security/login codes)": 63,
+    "Facebook notifications (all except security/login codes)": 64,
     "Petco": 19,
     "Sender name is this mailbox's own name (scare-mail)": 3,
     "Petco (by name)": 4,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-28T03:46:28Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-11-28T04:16:32Z",
       "moved": 1,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-06T13:12:04Z",
+      "moved": 2,
+      "scanned": 6,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-06T12:41:59Z",
+  "last_run": "2026-12-06T13:12:04Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 6,
+  "last_moved": 2
 }
