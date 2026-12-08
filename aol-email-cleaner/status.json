@@ -1,16 +1,16 @@
 {
-  "total_moved": 1815,
+  "total_moved": 1817,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 111,
-    "The Economist Today": 390,
+    "The Economist Today": 391,
     "AI Automation Agency Hub (Skool)": 43,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
     "YCharts": 30,
     "Scott Galloway / Prof G Media": 14,
     "Rye Recreation (CommunityPass)": 99,
-    "StubHub events": 91,
+    "StubHub events": 92,
     "Discord": 49,
     "The Capitol Theatre": 5,
     "Yutori": 32,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-30T12:31:40Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-11-30T12:31:54Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 1,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-08T21:56:43Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-08T21:26:37Z",
+  "last_run": "2026-12-08T21:56:43Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 2,
-  "last_moved": 1
+  "last_scanned": 4,
+  "last_moved": 2
 }
