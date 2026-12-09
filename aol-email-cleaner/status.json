@@ -1,5 +1,5 @@
 {
-  "total_moved": 1820,
+  "total_moved": 1821,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 111,
@@ -42,7 +42,7 @@
     "Fake State Farm (brand name from a non-State Farm domain)": 6,
     "BuyMoreStore spam (libertyroofing, ...)": 2,
     "Fake State Farm (dearhunk.com)": 1,
-    "Throwaway shop-domain spam (naming pattern)": 196,
+    "Throwaway shop-domain spam (naming pattern)": 197,
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-11-30T22:34:52Z",
-      "moved": 0,
-      "scanned": 1398,
-      "ok": true
-    },
     {
       "t": "2026-11-30T23:05:15Z",
       "moved": 0,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-12-09T08:29:25Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-09T07:59:20Z",
+  "last_run": "2026-12-09T08:29:25Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 1,
-  "last_moved": 0
+  "last_moved": 1
 }
