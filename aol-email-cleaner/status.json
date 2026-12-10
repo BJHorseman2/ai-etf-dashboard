@@ -1,5 +1,5 @@
 {
-  "total_moved": 1828,
+  "total_moved": 1829,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -68,7 +68,7 @@
     "Petco": 19,
     "Sender name is this mailbox's own name (scare-mail)": 4,
     "Petco (by name)": 4,
-    "Amazon name from a non-Amazon domain": 6,
+    "Amazon name from a non-Amazon domain": 7,
     "HomeWarranty spam (by name)": 5,
     "Paramount name from a non-Paramount domain": 6,
     "worldcartdirect.org spam (FI00RING Deal)": 9,
@@ -118,12 +118,6 @@
     "Zip-HUDHomes spam (by name)": 1
   },
   "history": [
-    {
-      "t": "2026-12-01T17:39:55Z",
-      "moved": 2,
-      "scanned": 5,
-      "ok": true
-    },
     {
       "t": "2026-12-01T18:10:02Z",
       "moved": 2,
@@ -2517,12 +2511,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-10T03:04:33Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-10T02:34:29Z",
+  "last_run": "2026-12-10T03:04:33Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 1
 }
