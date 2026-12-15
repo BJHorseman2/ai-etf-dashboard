@@ -1,5 +1,5 @@
 {
-  "total_moved": 2465,
+  "total_moved": 2467,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -42,7 +42,7 @@
     "Fake State Farm (brand name from a non-State Farm domain)": 6,
     "BuyMoreStore spam (libertyroofing, ...)": 2,
     "Fake State Farm (dearhunk.com)": 1,
-    "Throwaway shop-domain spam (naming pattern)": 209,
+    "Throwaway shop-domain spam (naming pattern)": 210,
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
@@ -104,7 +104,7 @@
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 3,
     "Upwork": 20,
-    "Pattern: sender name ends in '..' or '!!'": 35,
+    "Pattern: sender name ends in '..' or '!!'": 36,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 15,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 54,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 5
   },
   "history": [
-    {
-      "t": "2026-12-07T18:19:26Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-07T18:19:41Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 1089,
       "ok": true
+    },
+    {
+      "t": "2026-12-15T07:36:29Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-15T07:06:08Z",
+  "last_run": "2026-12-15T07:36:29Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1089,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
