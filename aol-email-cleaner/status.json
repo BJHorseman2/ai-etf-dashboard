@@ -1,5 +1,5 @@
 {
-  "total_moved": 2489,
+  "total_moved": 2490,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -107,7 +107,7 @@
     "Pattern: sender name ends in '..' or '!!'": 37,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 15,
-    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 56,
+    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 57,
     "Pattern: sender name joins words with an underscore": 15,
     "Twisted Willow Wellness": 7,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 5,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 6
   },
   "history": [
-    {
-      "t": "2026-12-08T09:23:11Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-08T09:23:25Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 1130,
       "ok": true
+    },
+    {
+      "t": "2026-12-15T22:41:08Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-15T22:10:50Z",
+  "last_run": "2026-12-15T22:41:08Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1130,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 1
 }
