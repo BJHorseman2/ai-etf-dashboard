@@ -1249,8 +1249,8 @@ get in touch with our customer service to cancel your annual subscription and re
 BODY_TEST_CASES = [
     ('Amazon.com <store-news@amazon.com>', 'We found something you might like', "", 'amazon-recommendations'),
     ('Amazon.com <store-news@amazon.com>', 'How to spot and avoid scams', "", None),
-    ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'This 50% code has your name on it', "", None),
-    ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'Busy week? Save 50% on 3 orders', "", None),
+    ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'This 50% code has your name on it', "", "doordash-promo"),
+    ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'Busy week? Save 50% on 3 orders', "", "doordash-promo"),
     ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'Order Confirmation for Mark', "", None),
     ('Hilton Honors <noreply@h5.hilton.com>', "We're giving the gift of Silver", "", 'hilton-honors-promo'),
     ('Hilton Honors <noreply@h5.hilton.com>', 'Your reservation confirmation', "", None),
