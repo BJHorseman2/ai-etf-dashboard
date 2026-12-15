@@ -1,5 +1,5 @@
 {
-  "total_moved": 2481,
+  "total_moved": 2483,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -95,7 +95,7 @@
     "ConcealedCarry / USCCA pitch spam (by name)": 1,
     "Food Benefits Team spam (by name)": 2,
     "jcjbelief.com spam (Food Benefits Team)": 1,
-    "Throwaway junk domains (Nov 26 review)": 64,
+    "Throwaway junk domains (Nov 26 review)": 65,
     "FlooringPartners spam (by name)": 6,
     "InternetOffers spam (by name, lookalike-proof)": 1,
     "Home Internet Offers spam (by name, lookalike-proof)": 1,
@@ -131,7 +131,7 @@
     "American Airlines AAdvantage promotions": 41,
     "Caesars Sportsbook promotions": 3,
     "DoorDash promotions": 13,
-    "Mighty Quinn's BBQ": 8,
+    "Mighty Quinn's BBQ": 9,
     "BE LOVE apparel": 6,
     "Booking.com campaigns": 12,
     "Bezel watch emails": 104,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 5
   },
   "history": [
-    {
-      "t": "2026-12-08T04:21:54Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-08T04:22:08Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 1111,
       "ok": true
+    },
+    {
+      "t": "2026-12-15T17:39:39Z",
+      "moved": 2,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-15T17:09:21Z",
+  "last_run": "2026-12-15T17:39:39Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1111,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 2
 }
