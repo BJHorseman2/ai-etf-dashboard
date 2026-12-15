@@ -253,6 +253,11 @@ def match_rule(rule, ctx):
         return False
     if subject_re and not re.search(subject_re, ctx["subject"], re.I):
         return False
+    # subject_not_regex: never match when the Subject matches (keeps receipts
+    # and account mail from a sender whose marketing is blocked)
+    subject_not = rule.get("subject_not_regex", "")
+    if subject_not and re.search(subject_not, ctx["subject"], re.I):
+        return False
 
     if body_all or body_any or body_groups or body_re or max_text is not None:
         body = ctx["get_body"]()
@@ -1068,6 +1073,14 @@ TEST_CASES = [
     ("Blue Lume GIasses <a@brand-new.example>", "", "name-capital-i-for-l"),
     ("Kendra <k@cozylivingspot.info>", "", "junk-tld-keyword-domain"),
     ("LinkedIn <jobs-noreply@linkedin.com>", "", None),
+    ("Amazon.com <auto-confirm@amazon.com>", "Your Amazon.com order", None),
+    ("AlphaSignal <briefing@alphasignal.ai>", "x", "alphasignal"),
+    ("The Pragmatic Engineer <pragmaticengineer+the-pulse@substack.com>", "x", "pragmatic-engineer-substack"),
+    ("Substack <no-reply@substack.com>", "5 more", None),
+    ("Uber Eats <uber@uber.com>", "Hungry?", None),
+    ("CVS ExtraCare <extracare@mystore.cvs.com>", "x", None),
+    ("JetBlue <jetblueairways@marketing.jetblue.com>", "x", None),
+    ("Coinbase <no-reply@mail.coinbase.com>", "x", None),
     ("CampInTouch <do-not-reply@auth.campminder.com>", "", None),
     ("Chipinaw & SIlver Lake <info@chipinaw.com>", "", None),
     ("Buzz <no-reply@auth.builderlab.xyz>", "Verify your email address", None),
@@ -1078,10 +1091,8 @@ TEST_CASES = [
     ("Liz McIntyre <liz@firm.example>", "", None),
     ("Smith Bros. <a@firm.example>", "", None),
     ("Dunder Mifflin Corp. <a@firm.example>", "", None),
-    ("Bezel <team@getbezel.com>", "", None),
-    ("Michael Burry <michaeljburry@substack.com>", "", None),
+    ("Michael Burry <michaeljburry@substack.com>", "", "michael-burry-substack"),
     ("Scott Galloway & Ed Elson <profgmedia+markets-newsletter@substack.com>", "", None),
-    ("Amazon.com <store-news@amazon.com>", "", None),
     ("Auth0 <no-reply@auth0.com>", "", None),
     ("Acme Inc. <billing@acme.com>", "", None),
     ("John Smith Jr. <jsmith@lawfirm.example>", "", None),
@@ -1091,9 +1102,7 @@ TEST_CASES = [
     ("Home Depot <homedepot@email.homedepot.com>", "", None),
     ("H2O Wireless <care@h2owireless.com>", "", None),
     # real companies the owner chose to keep
-    ("Amazon.com <store-news@amazon.com>", "", None),
     ("Uber Eats <ubereats@uber.com>", "", None),
-    ("Hilton Honors <noreply@h5.hilton.com>", "", None),
     ("Lend ing F0R BAD Cred it <pldaxswkqetmvra@wish-montenegro.com>", "", "loan-spam-address"),
     ("Lend ing F0R BAD Cred it <zznewrandom@other-spam-domain.example>", "", "loan-spam-name"),
     ("ProductReportCard.com <support@productreportcard.com>", "", "productreportcard-address"),
@@ -1238,6 +1247,15 @@ get in touch with our customer service to cancel your annual subscription and re
 
 # (From header, Subject, raw body, expected rule id or None)
 BODY_TEST_CASES = [
+    ('Amazon.com <store-news@amazon.com>', 'We found something you might like', "", 'amazon-recommendations'),
+    ('Amazon.com <store-news@amazon.com>', 'How to spot and avoid scams', "", None),
+    ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'This 50% code has your name on it', "", None),
+    ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'Busy week? Save 50% on 3 orders', "", None),
+    ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'Order Confirmation for Mark', "", None),
+    ('Hilton Honors <noreply@h5.hilton.com>', "We're giving the gift of Silver", "", 'hilton-honors-promo'),
+    ('Hilton Honors <noreply@h5.hilton.com>', 'Your reservation confirmation', "", None),
+    ('Bezel <team@getbezel.com>', 'Auctions Drop 917: 140 watches', "", 'bezel'),
+    ('Bloomberg <subscriptions@message.bloomberg.com>', 'Save $260 before the offer ends', "", 'bloomberg-subscription-offers'),
     # the HTML-receipt variant with no PDF, new wording, phone number in body
     ("Philip M. Lawson <randomname@gmail.com>", "Receipt", SCAM_BODY_V2, "fake-receipt-scam-content-v2"),
     # a friend on gmail mentioning McAfee and a renewal, but no phone-number hook: untouched

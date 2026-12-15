@@ -1255,6 +1255,133 @@
         "att.net",
         "sbcglobal.net"
       ]
+    },
+    {
+      "id": "amazon-recommendations",
+      "label": "Amazon 'We found something you might like'",
+      "from_email": "store-news@amazon.com",
+      "subject_regex": "we found something you might like"
+    },
+    {
+      "id": "amazon-business-promo",
+      "label": "Amazon Business promotions",
+      "from_email": "no-reply@business.amazon.com",
+      "subject_not_regex": "order|receipt|refund|confirm|reservation|booking|itinerary|purchase|payment|invoice|statement|password|verif|security|sign.?in|log.?in|code\\b|your (stay|ticket|tickets|trip)\\b|deliver|cancel"
+    },
+    {
+      "id": "bezel",
+      "label": "Bezel watch emails",
+      "from_email": "team@getbezel.com",
+      "subject_not_regex": "order|receipt|refund|payment|invoice|password|verif|shipped|deliver"
+    },
+    {
+      "id": "everywatch",
+      "label": "EveryWatch",
+      "from_domain_in": [
+        "everywatch.com"
+      ],
+      "subject_not_regex": "password|verif|receipt|invoice"
+    },
+    {
+      "id": "belove-apparel",
+      "label": "BE LOVE apparel",
+      "from_email": "info@beloveapparel.com"
+    },
+    {
+      "id": "piecaken",
+      "label": "PieCaken Bakeshop",
+      "from_email": "info@piecakenbakeshop.com"
+    },
+    {
+      "id": "hilton-honors-promo",
+      "label": "Hilton Honors promotions",
+      "from_email": "noreply@h5.hilton.com",
+      "subject_not_regex": "order|receipt|refund|confirm|reservation|booking|itinerary|purchase|payment|invoice|statement|password|verif|security|sign.?in|log.?in|code\\b|your (stay|ticket|tickets|trip)\\b|deliver|cancel"
+    },
+    {
+      "id": "aadvantage-promo",
+      "label": "American Airlines AAdvantage promotions",
+      "from_email": "loyalty@loyalty.ms.aa.com",
+      "subject_not_regex": "order|receipt|refund|confirm|reservation|booking|itinerary|purchase|payment|invoice|statement|password|verif|security|sign.?in|log.?in|code\\b|your (stay|ticket|tickets|trip)\\b|deliver|cancel"
+    },
+    {
+      "id": "booking-campaigns",
+      "label": "Booking.com campaigns",
+      "from_email": "email.campaign@sg.booking.com"
+    },
+    {
+      "id": "doordash-promo",
+      "label": "DoorDash promotions",
+      "from_regex": "^no-reply_at_doordash_com_[^@]*@privaterelay\\.appleid\\.com$|^no-reply@doordash\\.com$",
+      "subject_not_regex": "order (confirm|receipt|is|has|from|update)|your order|receipt|refund|verif|password|security|sign.?in|log.?in|dasher|on (its|the) way|arriv|delivered|cancel|payment|account"
+    },
+    {
+      "id": "mighty-quinns",
+      "label": "Mighty Quinn's BBQ",
+      "from_email": "info@mightyquinnsbbq.com"
+    },
+    {
+      "id": "caesars-promos",
+      "label": "Caesars Sportsbook promotions",
+      "from_domain_in": [
+        "caesars-digital-promotions.com"
+      ]
+    },
+    {
+      "id": "amc-promo",
+      "label": "AMC Theatres promotions",
+      "from_email": "noreply@email.amctheatres.com",
+      "subject_not_regex": "order|receipt|refund|confirm|purchase|payment|password|verif|cancel"
+    },
+    {
+      "id": "broadway-direct",
+      "label": "Broadway Direct",
+      "from_email": "ticketing@bdwayinfo.com",
+      "subject_not_regex": "order|receipt|refund|confirm|purchase|payment"
+    },
+    {
+      "id": "alphasignal",
+      "label": "AlphaSignal",
+      "from_domain_in": [
+        "alphasignal.ai"
+      ]
+    },
+    {
+      "id": "michael-burry-substack",
+      "label": "Michael Burry (Substack)",
+      "from_email": "michaeljburry@substack.com"
+    },
+    {
+      "id": "hashtalk-substack",
+      "label": "Hashtalk by Sankalp (Substack)",
+      "from_email": "hashtalks@substack.com"
+    },
+    {
+      "id": "pragmatic-engineer-substack",
+      "label": "The Pragmatic Engineer (Substack)",
+      "from_regex": "^pragmaticengineer(\\+[^@]*)?@substack\\.com$"
+    },
+    {
+      "id": "intro-co",
+      "label": "Intro",
+      "from_email": "hi@intro.co",
+      "subject_not_regex": "receipt|refund|payment|invoice|password|verif|confirmed|your (call|session|booking)"
+    },
+    {
+      "id": "bloomberg-subscription-offers",
+      "label": "Bloomberg subscription offers",
+      "from_email": "subscriptions@message.bloomberg.com",
+      "subject_not_regex": "receipt|payment|invoice|password|verif|renew"
+    },
+    {
+      "id": "kilo-code",
+      "label": "Kilo newsletter",
+      "from_email": "hi@news.kilocode.ai"
+    },
+    {
+      "id": "icebreaker",
+      "label": "Icebreaker updates",
+      "from_email": "updates@icebreaker.xyz"
     }
   ]
 }
