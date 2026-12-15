@@ -1148,7 +1148,7 @@
     {
       "id": "junk-tld-keyword-domain",
       "label": "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)",
-      "from_regex": "@([a-z0-9-]+\\.)*[a-z0-9-]*(home|shop|store|cart|market|deal|discount|daily|retail|product|buy|style|luxur|world|offer|saving|corner|nest|gallery|finds|trend|living|essential|space|basket|choice|everyday|house|build|landscape|comment)[a-z0-9-]*\\.(info|in|store|shop|xyz|club|top|site|online)$"
+      "from_regex": "@([a-z0-9-]+\\.)*[a-z0-9-]*(home|shop|store|cart|market|deal|discount|daily|retail|product|buy|style|luxur|world|offer|saving|corner|nest|gallery|finds|trend|living|essential|space|basket|choice|everyday|house|landscape|comment)[a-z0-9-]*\\.(info|in|store|shop|xyz|club|top|site|online)$"
     },
     {
       "id": "brand-localpart-wrong-domain",
@@ -1236,7 +1236,7 @@
     {
       "id": "name-capital-i-for-l",
       "label": "Pattern: capital I standing in for a lowercase L inside a word",
-      "display_name_regex": "[a-z](?<!Linked)(?<!Mc)(?<!Mac)(?<!Built)(?<!Check)(?<!Sign)(?<!Plug)(?<!Tune)(?<!Walk)(?<!Log)(?<!Opt)(?<!Open)I[a-z]|\\b[A-CE-Z]I[a-z]{2,}",
+      "display_name_regex": "[a-z](?<!Mc)(?<!Mac)I(?!n(?![a-z]))[a-z]|\\b[BCFGPS]I[aeiou][a-z]+",
       "from_domain_not_in": [
         "gmail.com",
         "googlemail.com",
