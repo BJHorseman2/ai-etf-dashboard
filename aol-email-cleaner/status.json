@@ -1,5 +1,5 @@
 {
-  "total_moved": 2471,
+  "total_moved": 2473,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -104,10 +104,10 @@
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 3,
     "Upwork": 20,
-    "Pattern: sender name ends in '..' or '!!'": 36,
+    "Pattern: sender name ends in '..' or '!!'": 37,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 15,
-    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 55,
+    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 56,
     "Pattern: sender name joins words with an underscore": 15,
     "Twisted Willow Wellness": 7,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 5,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 5
   },
   "history": [
-    {
-      "t": "2026-12-07T21:20:26Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-07T21:50:30Z",
       "moved": 1,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-15T11:07:21Z",
+      "moved": 2,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-15T10:37:16Z",
+  "last_run": "2026-12-15T11:07:21Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 2
 }
