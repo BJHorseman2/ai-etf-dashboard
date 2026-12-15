@@ -694,6 +694,51 @@ def move_messages(conn, matches, folder):
     return moved
 
 
+def junk_folder_listing(conn, rules, limit=700):
+    """Dry-run aid: list the newest messages (by UID, i.e. by arrival in the
+    folder) of every spam/bulk/junk folder, noting which rule, if any, would
+    already catch each one. Lets the operator see what the owner filed as
+    junk by hand."""
+    out = []
+    typ, data = conn.list()
+    names = []
+    for line in (data or []) if typ == "OK" else []:
+        if isinstance(line, bytes):
+            line = line.decode("utf-8", errors="replace")
+        m = re.search(r' (?:"([^"]*)"|(\S+))$', line or "")
+        if m:
+            names.append(m.group(1) or m.group(2))
+    out.append("folders: " + " | ".join(names))
+    for name in names:
+        if not re.search(r"spam|bulk|junk|trash|delet", name, re.I):
+            continue
+        typ, _ = conn.select('"%s"' % name, readonly=True)
+        if typ != "OK":
+            out.append("== %s: could not open" % name)
+            continue
+        typ, data = conn.uid("SEARCH", None, "ALL")
+        uids = [u for u in (data[0].split() if typ == "OK" and data and data[0] else []) if u]
+        out.append("== %s: %d message(s), newest %d shown (uid | rule | from | date | subject)"
+                   % (name, len(uids), min(limit, len(uids))))
+        uids = uids[-limit:]
+        for start in range(0, len(uids), FETCH_CHUNK):
+            chunk = uids[start:start + FETCH_CHUNK]
+            hdrs = fetch_headers_bulk(conn, chunk)
+            for uid in chunk:
+                h = hdrs.get(uid)
+                if h is None:
+                    continue
+                rule = find_matching_rule(rules, h)
+                name_, addr = parse_addr(h.get("From", ""))
+                rt = parse_addr(h.get("Reply-To", ""))[1] if h.get("Reply-To") else ""
+                out.append("%s | %s | %s <%s>%s | %s | %s" % (
+                    uid.decode(), rule.get("id") if rule else "-", name_, addr,
+                    (" reply-to:" + rt) if rt and rt != addr else "",
+                    decode_header_str(h.get("Date", "")).strip()[:22],
+                    decode_header_str(h.get("Subject", "")).strip()[:80]))
+    return "\n".join(out)
+
+
 def format_report(matches, dry_run, folder):
     lines = []
     verb = "WOULD MOVE" if dry_run else "MOVED"
@@ -834,6 +879,8 @@ def run(dry_run):
                 report += ("\n\n===== INBOX SENDER INVENTORY (unmatched, last %d days) =====\n"
                            "count | list? | sender | last date | recent subjects\n%s"
                            % (lookback, "\n".join(lines)))
+            if os.environ.get("AOL_CLEANER_JUNKLIST") == "1":
+                report += "\n\n===== JUNK FOLDER LISTING =====\n" + junk_folder_listing(conn, rules)
             by_rule = {}
             for _, rule, _info in matches:
                 label = rule.get("label", rule.get("id", "?"))
@@ -1010,6 +1057,31 @@ TEST_CASES = [
     ("Nice Things <kendra@cozyhomenest.in>", "", "junk-tld-keyword-domain"),
     ("Nice Things <belk@brand-new.example>", "", "brand-localpart-wrong-domain"),
     # look-alikes of those tricks that are legitimate and must stay
+    ("Your Bathr00m Upgrade. <a@brand-new.example>", "", "name-zero-for-o"),
+    ("Harbor Freight <x@abrogateamino.org>", "", "junk-domains-dec15"),
+    ("The Wakeup from Sean McNulty <d@gambitcandidacy.com>", "", "junk-domains-dec15"),
+    ("10 Favorite Things <b@shop.commentcarmela.info>", "", "junk-tld-keyword-domain"),
+    ("Laura Geller <>", "Exclusive Savings", "empty-from-address"),
+    ("Endurance-AffiIiates. <a@brand-new.example>", "", "name-trailing-dot-word"),
+    ("FORTlVA SUPPORT <a@brand-new.example>", "", "name-lowercase-l-in-caps"),
+    ("MEDVl Concierge <a@brand-new.example>", "", "name-lowercase-l-in-caps"),
+    ("Blue Lume GIasses <a@brand-new.example>", "", "name-capital-i-for-l"),
+    ("Kendra <k@cozylivingspot.info>", "", "junk-tld-keyword-domain"),
+    ("LinkedIn <jobs-noreply@linkedin.com>", "", None),
+    ("CampInTouch <do-not-reply@auth.campminder.com>", "", None),
+    ("Chipinaw & SIlver Lake <info@chipinaw.com>", "", None),
+    ("Buzz <no-reply@auth.builderlab.xyz>", "Verify your email address", None),
+    ("GIobeLife Offer <a@brand-new.example>", "", "name-capital-i-for-l"),
+    ("HousehoId - Protections <a@brand-new.example>", "", "name-capital-i-for-l"),
+    ("DIRECTV <a@directv.com>", "", None),
+    ("OpenAI <noreply@openai.com>", "", None),
+    ("Liz McIntyre <liz@firm.example>", "", None),
+    ("Smith Bros. <a@firm.example>", "", None),
+    ("Dunder Mifflin Corp. <a@firm.example>", "", None),
+    ("Bezel <team@getbezel.com>", "", None),
+    ("Michael Burry <michaeljburry@substack.com>", "", None),
+    ("Scott Galloway & Ed Elson <profgmedia+markets-newsletter@substack.com>", "", None),
+    ("Amazon.com <store-news@amazon.com>", "", None),
     ("Auth0 <no-reply@auth0.com>", "", None),
     ("Acme Inc. <billing@acme.com>", "", None),
     ("John Smith Jr. <jsmith@lawfirm.example>", "", None),

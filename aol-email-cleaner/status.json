@@ -1,5 +1,5 @@
 {
-  "total_moved": 1888,
+  "total_moved": 2028,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -85,7 +85,7 @@
     "everydaystylestore.com spam (Save Money with FBZ)": 27,
     "\"Save Money with FBZ\" spam (by name, accent-proof)": 2,
     "Fake Empire Today flooring (name from a non-Empire domain)": 8,
-    "Fake Americor (name from a non-Americor domain)": 9,
+    "Fake Americor (name from a non-Americor domain)": 10,
     "shopwithtrust.info spam (Americor Financial)": 9,
     "shoptheworld.info spam (H0ME InsuranceReview)": 9,
     "dracoofficemate.com spam (The Thoughtful Note)": 6,
@@ -102,28 +102,28 @@
     "Fake order receipt (Sheila Kalita)": 1,
     "Fake order receipt (Linda Palladino)": 1,
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
-    "Fake EmpireToday flooring (joined-up name)": 1,
-    "Upwork": 15,
-    "Pattern: sender name ends in '..' or '!!'": 30,
-    "Pattern: sender name uses a zero in place of the letter O": 45,
-    "Pattern: sender name starts with a dot or dash": 12,
-    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 33,
-    "Pattern: sender name joins words with an underscore": 6,
+    "Fake EmpireToday flooring (joined-up name)": 3,
+    "Upwork": 20,
+    "Pattern: sender name ends in '..' or '!!'": 35,
+    "Pattern: sender name uses a zero in place of the letter O": 66,
+    "Pattern: sender name starts with a dot or dash": 15,
+    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 54,
+    "Pattern: sender name joins words with an underscore": 15,
     "Twisted Willow Wellness": 7,
-    "Pattern: a store's name used as the mailbox on an unrelated domain": 1,
-    "Envato Market": 2,
+    "Pattern: a store's name used as the mailbox on an unrelated domain": 5,
+    "Envato Market": 4,
     "Throwaway junk domains (Nov 27 batch)": 12,
     "Navien feedback survey (Birdeye)": 2,
     "Fake A.A.R.P. membership pitch (by name)": 2,
-    "Zip-HUDHomes spam (by name)": 1
+    "Zip-HUDHomes spam (by name)": 1,
+    "Pattern: capital I standing in for a lowercase L inside a word": 7,
+    "Pattern: sender name ends with a full word and a dot": 9,
+    "VehicleProtection / auto warranty spam (by name)": 1,
+    "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
+    "Pattern: sender shows a name but no email address": 19,
+    "Throwaway junk domains (Dec 15 batch, from deleted mail)": 28
   },
   "history": [
-    {
-      "t": "2026-12-07T10:17:22Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-07T10:47:27Z",
       "moved": 0,
@@ -2510,6 +2510,12 @@
       "t": "2026-12-15T00:04:11Z",
       "moved": 0,
       "scanned": 2,
+      "ok": true
+    },
+    {
+      "t": "2026-12-15T00:28:54Z",
+      "moved": 140,
+      "scanned": 6182,
       "ok": true
     },
     {
