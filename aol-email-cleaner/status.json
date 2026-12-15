@@ -146,12 +146,6 @@
   },
   "history": [
     {
-      "t": "2026-12-07T20:50:20Z",
-      "moved": 1,
-      "scanned": 3,
-      "ok": true
-    },
-    {
       "t": "2026-12-07T21:20:26Z",
       "moved": 0,
       "scanned": 1,
@@ -2544,9 +2538,15 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-15T10:37:16Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-15T10:07:11Z",
+  "last_run": "2026-12-15T10:37:16Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
