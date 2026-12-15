@@ -710,7 +710,7 @@ def junk_folder_listing(conn, rules, limit=700):
             names.append(m.group(1) or m.group(2))
     out.append("folders: " + " | ".join(names))
     for name in names:
-        if not re.search(r"spam|bulk|junk", name, re.I):
+        if not re.search(r"spam|bulk|junk|trash|delet", name, re.I):
             continue
         typ, _ = conn.select('"%s"' % name, readonly=True)
         if typ != "OK":
