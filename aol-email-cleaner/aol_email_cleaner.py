@@ -1247,6 +1247,13 @@ get in touch with our customer service to cancel your annual subscription and re
 
 # (From header, Subject, raw body, expected rule id or None)
 BODY_TEST_CASES = [
+    ("Bezel <team@getbezel.com>", "You've Received an Offer | Explorer II 42 / White", "", None),
+    ("Bezel <team@getbezel.com>", "Your Rolex is live on Bezel!", "", None),
+    ("Bezel <team@getbezel.com>", "New request for a watch in your inventory", "", None),
+    ("Sales Advisory <advisory@everywatch.com>", "You have a new offer on your Rolex Explorer II 216570", "", None),
+    ("EveryWatch <newsletter@everywatch.com>", "Mark, Your Weekly Watch Insights.", "", "everywatch"),
+    ("American Airlines <loyalty@loyalty.ms.aa.com>", "Mark, view your June 2026 account summary", "", None),
+    ("American Airlines <loyalty@loyalty.ms.aa.com>", "Earn miles with AAdvantage partners and offers", "", "aadvantage-promo"),
     ('Amazon.com <store-news@amazon.com>', 'We found something you might like', "", 'amazon-recommendations'),
     ('Amazon.com <store-news@amazon.com>', 'How to spot and avoid scams', "", None),
     ('DoorDash <no-reply_at_doordash_com_abc_1@privaterelay.appleid.com>', 'This 50% code has your name on it', "", "doordash-promo"),

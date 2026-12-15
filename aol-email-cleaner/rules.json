@@ -1272,7 +1272,7 @@
       "id": "bezel",
       "label": "Bezel watch emails",
       "from_email": "team@getbezel.com",
-      "subject_not_regex": "order|receipt|refund|payment|invoice|password|verif|shipped|deliver"
+      "subject_not_regex": "order|receipt|refund|payment|invoice|password|verif|shipped|deliver|received an offer|submitted|is live on|new request|your inventory|your (watch|rolex|listing)|\\bsold\\b|payout"
     },
     {
       "id": "everywatch",
@@ -1280,7 +1280,7 @@
       "from_domain_in": [
         "everywatch.com"
       ],
-      "subject_not_regex": "password|verif|receipt|invoice"
+      "subject_not_regex": "password|verif|receipt|invoice|new offer|registration"
     },
     {
       "id": "belove-apparel",
@@ -1302,7 +1302,7 @@
       "id": "aadvantage-promo",
       "label": "American Airlines AAdvantage promotions",
       "from_email": "loyalty@loyalty.ms.aa.com",
-      "subject_not_regex": "order|receipt|refund|confirm|reservation|booking|itinerary|purchase|payment|invoice|statement|password|verif|security|sign.?in|log.?in|code\\b|your (stay|ticket|tickets|trip)\\b|deliver|cancel"
+      "subject_not_regex": "order|receipt|refund|confirm|reservation|booking|itinerary|purchase|payment|invoice|statement|password|verif|security|sign.?in|log.?in|code\\b|your (stay|ticket|tickets|trip)\\b|deliver|cancel|account summary|upcoming trip"
     },
     {
       "id": "booking-campaigns",
