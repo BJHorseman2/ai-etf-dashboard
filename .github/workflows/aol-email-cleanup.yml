@@ -66,6 +66,8 @@ jobs:
           AOL_CLEANER_DIAG: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[diag]') && '1' || '0' }}
           # [inventory] adds a catalog of unmatched inbox senders to the dry-run report
           AOL_CLEANER_INVENTORY: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[inventory]') && '1' || '0' }}
+          # [junk-list] adds a listing of the spam/junk folders to the dry-run report
+          AOL_CLEANER_JUNKLIST: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[junk-list]') && '1' || '0' }}
           # schedule = real run; push = dry-run unless the commit message
           # says [real-run]; manual dispatch = whichever mode was chosen
           MODE: ${{ github.event_name == 'schedule' && 'run' || (github.event_name == 'push' && ((contains(github.event.head_commit.message, '[real-run]') || contains(github.event.head_commit.message, '[deep-clean]')) && 'run' || 'dry-run')) || inputs.mode }}
@@ -101,7 +103,7 @@ jobs:
           # dry-run: emit the report base64-encoded so the operator can
           # retrieve it from the job log without a plaintext public listing
           if [ "$MODE" = "dry-run" ] && [ -f "$AOL_CLEANER_REPORT" ]; then
-            if { [ -n "$SEARCH_TERMS" ] || [ "$AOL_CLEANER_INVENTORY" = "1" ]; } && [ -f aol-email-cleaner/report-public.pem ]; then
+            if { [ -n "$SEARCH_TERMS" ] || [ "$AOL_CLEANER_INVENTORY" = "1" ] || [ "$AOL_CLEANER_JUNKLIST" = "1" ]; } && [ -f aol-email-cleaner/report-public.pem ]; then
               # search results contain personal mail: encrypt to the operator's
               # public key (AES-256 for the body, RSA-OAEP for the AES key)
               KEYFILE="$RUNNER_TEMP/report.key"
