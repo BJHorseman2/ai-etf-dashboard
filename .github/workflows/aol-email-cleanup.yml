@@ -31,7 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     # continuous runs (schedule / manual "run") stay up ~5h45m scanning every
     # 30 min, because GitHub starts cron jobs only sporadically on busy days
-    timeout-minutes: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[deep-clean]'))) && 355 || 25 }}
+    timeout-minutes: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[deep-clean]') || contains(github.event.head_commit.message, '[days:')))) && 355 || 25 }}
     # skip pushes made by the status-update step below
     if: ${{ !contains(github.event.head_commit.message, '[skip-clean]') }}
     steps:
@@ -96,15 +96,15 @@ jobs:
           # inbox mail whose From/Subject contains a term (report is encrypted)
           SEARCH_TERMS="$(printf '%s' "$HEAD_MSG" | grep -oP '\[search:\s*\K[^\]]+' | head -1 || true)"
           export AOL_CLEANER_SEARCH="$SEARCH_TERMS"
-          # [days: N] in a push's commit message narrows/widens a dry run's window
+          # [days: N] in a push's commit message sets the lookback window (dry or real run)
           DAYS="$(printf '%s' "$HEAD_MSG" | grep -oP '\[days:\s*\K[0-9]+' | head -1 || true)"
-          if [ -n "$DAYS" ] && [ "$MODE" = "dry-run" ]; then export AOL_CLEANER_LOOKBACK="$DAYS"; fi
+          if [ -n "$DAYS" ] && [ "${GITHUB_EVENT_NAME}" = "push" ]; then export AOL_CLEANER_LOOKBACK="$DAYS"; fi
           python3 aol-email-cleaner/aol_email_cleaner.py "--$MODE"
           # dry-run: emit the report base64-encoded so the operator can
           # retrieve it from the job log without a plaintext public listing
           if [ "$MODE" = "dry-run" ] && [ -f "$AOL_CLEANER_REPORT" ]; then
-            if { [ -n "$SEARCH_TERMS" ] || [ "$AOL_CLEANER_INVENTORY" = "1" ] || [ "$AOL_CLEANER_JUNKLIST" = "1" ]; } && [ -f aol-email-cleaner/report-public.pem ]; then
-              # search results contain personal mail: encrypt to the operator's
+            if [ -f aol-email-cleaner/report-public.pem ]; then
+              # reports contain senders and subjects: encrypt to the operator's
               # public key (AES-256 for the body, RSA-OAEP for the AES key)
               KEYFILE="$RUNNER_TEMP/report.key"
               openssl rand -out "$KEYFILE" 32

@@ -1110,7 +1110,7 @@
     {
       "id": "name-zero-for-o",
       "label": "Pattern: sender name uses a zero in place of the letter O",
-      "display_name_regex": "[A-Za-z]0[A-Za-z]|(?<![A-Za-z0-9.,$#])0[A-Za-z]{3,}"
+      "display_name_regex": "[A-Za-z]0+[A-Za-z]|(?<![A-Za-z0-9.,$#])0[A-Za-z]{3,}"
     },
     {
       "id": "name-leading-punct",
@@ -1148,12 +1148,113 @@
     {
       "id": "junk-tld-keyword-domain",
       "label": "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)",
-      "from_regex": "@([a-z0-9-]+\\.)*[a-z0-9-]*(home|shop|store|cart|market|deal|discount|daily|retail|product|buy|style|luxur|world|offer|saving|corner|nest|gallery|finds|trend)[a-z0-9-]*\\.(info|in|store|shop|xyz|club|top|site|online)$"
+      "from_regex": "@([a-z0-9-]+\\.)*[a-z0-9-]*(home|shop|store|cart|market|deal|discount|daily|retail|product|buy|style|luxur|world|offer|saving|corner|nest|gallery|finds|trend|living|essential|space|basket|choice|everyday|house|build|landscape|comment)[a-z0-9-]*\\.(info|in|store|shop|xyz|club|top|site|online)$"
     },
     {
       "id": "brand-localpart-wrong-domain",
       "label": "Pattern: a store's name used as the mailbox on an unrelated domain",
       "from_regex": "^(belk|clinique|fabletics|zeteo|meidastouch)@(?!([a-z0-9-]+\\.)*(belk|clinique|fabletics|zeteo|meidastouch)\\.(com|org)$)"
+    },
+    {
+      "id": "junk-domains-dec15",
+      "label": "Throwaway junk domains (Dec 15 batch, from deleted mail)",
+      "from_domain_in": [
+        "homebuildtrust.com",
+        "abrogateamino.org",
+        "sashimiclonic.org",
+        "megatwomarkup.com",
+        "zctfish.org",
+        "atrocityamanuensis.org",
+        "choicebuyerhub.com",
+        "imperialhousestudio.com",
+        "thehomelandscape.com",
+        "dotgarage.org",
+        "caucustitular.com",
+        "glaciateready.com",
+        "gambitcandidacy.com",
+        "rqnfavor.org",
+        "diehardantecedent.com",
+        "holystonecomic.com",
+        "everydayessentialsbeautifullychosen.info",
+        "dpffact.org",
+        "kinshashaconley.com",
+        "theinvestmentbeacon.com",
+        "corralbeauty.org",
+        "ambulantlit.com",
+        "beachwfg.com",
+        "commentcarmela.info",
+        "quicktwomarkup.com",
+        "surprisewedge.com",
+        "peerjackass.org",
+        "bangkokguitar.com",
+        "thelifestylebasket.com",
+        "mylivingspace.info",
+        "ibhfair.com",
+        "quickassetsmarket.com",
+        "westboundbespoke.com",
+        "hyxguest.org",
+        "zxxauthor.com",
+        "uticayon.org",
+        "whaminward.org",
+        "targetlinenews.com"
+      ]
+    },
+    {
+      "id": "empty-from-address",
+      "label": "Pattern: sender shows a name but no email address",
+      "from_regex": "^$",
+      "display_name_regex": "\\S"
+    },
+    {
+      "id": "name-trailing-dot-word",
+      "label": "Pattern: sender name ends with a full word and a dot",
+      "display_name_regex": "[A-Za-z]{6,}\\.\\s*$",
+      "from_domain_not_in": [
+        "gmail.com",
+        "googlemail.com",
+        "yahoo.com",
+        "aol.com",
+        "outlook.com",
+        "hotmail.com",
+        "live.com",
+        "msn.com",
+        "icloud.com",
+        "me.com",
+        "mac.com",
+        "comcast.net",
+        "verizon.net",
+        "optonline.net",
+        "att.net",
+        "sbcglobal.net"
+      ]
+    },
+    {
+      "id": "name-lowercase-l-in-caps",
+      "label": "Pattern: lowercase L standing in for a capital I in an all-caps word",
+      "display_name_regex": "[A-Z]{2}l[A-Z]|[A-Z]l[A-Z]{2}|\\b[A-Z]{3,}l\\b"
+    },
+    {
+      "id": "name-capital-i-for-l",
+      "label": "Pattern: capital I standing in for a lowercase L inside a word",
+      "display_name_regex": "[a-z](?<!Linked)(?<!Mc)(?<!Mac)(?<!Built)(?<!Check)(?<!Sign)(?<!Plug)(?<!Tune)(?<!Walk)(?<!Log)(?<!Opt)(?<!Open)I[a-z]|\\b[A-CE-Z]I[a-z]{2,}",
+      "from_domain_not_in": [
+        "gmail.com",
+        "googlemail.com",
+        "yahoo.com",
+        "aol.com",
+        "outlook.com",
+        "hotmail.com",
+        "live.com",
+        "msn.com",
+        "icloud.com",
+        "me.com",
+        "mac.com",
+        "comcast.net",
+        "verizon.net",
+        "optonline.net",
+        "att.net",
+        "sbcglobal.net"
+      ]
     }
   ]
 }
