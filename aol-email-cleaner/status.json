@@ -1,5 +1,5 @@
 {
-  "total_moved": 2516,
+  "total_moved": 2517,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -134,7 +134,7 @@
     "Mighty Quinn's BBQ": 9,
     "BE LOVE apparel": 6,
     "Booking.com campaigns": 12,
-    "Bezel watch emails": 106,
+    "Bezel watch emails": 107,
     "EveryWatch": 12,
     "Amazon Business promotions": 12,
     "Bloomberg subscription offers": 34,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 7
   },
   "history": [
-    {
-      "t": "2026-12-09T06:59:11Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-09T07:29:15Z",
       "moved": 0,
@@ -2544,9 +2538,15 @@
       "moved": 1,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-16T20:46:53Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-16T20:16:48Z",
+  "last_run": "2026-12-16T20:46:53Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
