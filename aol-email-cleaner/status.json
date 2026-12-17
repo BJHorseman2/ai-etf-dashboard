@@ -1,9 +1,9 @@
 {
-  "total_moved": 2533,
+  "total_moved": 2535,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 413,
+    "The Economist Today": 414,
     "AI Automation Agency Hub (Skool)": 44,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -142,15 +142,9 @@
     "PieCaken Bakeshop": 1,
     "AlphaSignal": 20,
     "Michael Burry (Substack)": 9,
-    "The Pragmatic Engineer (Substack)": 7
+    "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-10T05:04:50Z",
-      "moved": 1,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-10T05:34:56Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 1,
       "scanned": 5,
       "ok": true
+    },
+    {
+      "t": "2026-12-17T18:52:25Z",
+      "moved": 2,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-17T18:22:19Z",
+  "last_run": "2026-12-17T18:52:25Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 5,
-  "last_moved": 1
+  "last_scanned": 3,
+  "last_moved": 2
 }
