@@ -1,5 +1,5 @@
 {
-  "total_moved": 2522,
+  "total_moved": 2523,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -64,7 +64,7 @@
     "Fake GEICO (khxbutton.com)": 1,
     "Fake Paramount+ (oneplaceforshopping.in)": 1,
     "Fake Healthcare.com Medicare (pervasionradiate.com)": 1,
-    "Facebook notifications (all except security/login codes)": 70,
+    "Facebook notifications (all except security/login codes)": 71,
     "Petco": 19,
     "Sender name is this mailbox's own name (scare-mail)": 4,
     "Petco (by name)": 4,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 7
   },
   "history": [
-    {
-      "t": "2026-12-09T13:30:45Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-09T14:00:50Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-17T03:18:25Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-17T02:48:21Z",
+  "last_run": "2026-12-17T03:18:25Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 2,
-  "last_moved": 0
+  "last_moved": 1
 }
