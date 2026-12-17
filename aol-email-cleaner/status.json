@@ -1,5 +1,5 @@
 {
-  "total_moved": 2532,
+  "total_moved": 2533,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -128,7 +128,7 @@
     "Hilton Honors promotions": 28,
     "Intro": 69,
     "Kilo newsletter": 8,
-    "American Airlines AAdvantage promotions": 42,
+    "American Airlines AAdvantage promotions": 43,
     "Caesars Sportsbook promotions": 3,
     "DoorDash promotions": 13,
     "Mighty Quinn's BBQ": 9,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 7
   },
   "history": [
-    {
-      "t": "2026-12-10T04:34:46Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-10T05:04:50Z",
       "moved": 1,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-17T18:22:19Z",
+      "moved": 1,
+      "scanned": 5,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-17T17:52:15Z",
+  "last_run": "2026-12-17T18:22:19Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 2,
-  "last_moved": 0
+  "last_scanned": 5,
+  "last_moved": 1
 }
