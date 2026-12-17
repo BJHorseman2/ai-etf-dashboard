@@ -1,5 +1,5 @@
 {
-  "total_moved": 2525,
+  "total_moved": 2527,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -10,7 +10,7 @@
     "YCharts": 31,
     "Scott Galloway / Prof G Media": 14,
     "Rye Recreation (CommunityPass)": 99,
-    "StubHub events": 94,
+    "StubHub events": 95,
     "Discord": 49,
     "The Capitol Theatre": 5,
     "Yutori": 32,
@@ -140,17 +140,11 @@
     "Bloomberg subscription offers": 34,
     "Hashtalk by Sankalp (Substack)": 1,
     "PieCaken Bakeshop": 1,
-    "AlphaSignal": 19,
+    "AlphaSignal": 20,
     "Michael Burry (Substack)": 8,
     "The Pragmatic Engineer (Substack)": 7
   },
   "history": [
-    {
-      "t": "2026-12-10T01:34:09Z",
-      "moved": 0,
-      "scanned": 1390,
-      "ok": true
-    },
     {
       "t": "2026-12-10T02:04:26Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-17T15:21:43Z",
+      "moved": 2,
+      "scanned": 5,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-17T14:51:39Z",
+  "last_run": "2026-12-17T15:21:43Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 5,
+  "last_moved": 2
 }
