@@ -1,5 +1,5 @@
 {
-  "total_moved": 2574,
+  "total_moved": 2575,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -123,7 +123,7 @@
     "Pattern: sender shows a name but no email address": 20,
     "Throwaway junk domains (Dec 15 batch, from deleted mail)": 49,
     "Amazon 'We found something you might like'": 35,
-    "Broadway Direct": 10,
+    "Broadway Direct": 11,
     "AMC Theatres promotions": 20,
     "Hilton Honors promotions": 29,
     "Intro": 70,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-11T06:11:20Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-11T06:41:25Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-18T23:00:49Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-18T22:30:44Z",
+  "last_run": "2026-12-18T23:00:49Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 2,
-  "last_moved": 0
+  "last_scanned": 1,
+  "last_moved": 1
 }
