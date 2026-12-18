@@ -1,5 +1,5 @@
 {
-  "total_moved": 2567,
+  "total_moved": 2569,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -121,7 +121,7 @@
     "VehicleProtection / auto warranty spam (by name)": 1,
     "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
     "Pattern: sender shows a name but no email address": 20,
-    "Throwaway junk domains (Dec 15 batch, from deleted mail)": 48,
+    "Throwaway junk domains (Dec 15 batch, from deleted mail)": 49,
     "Amazon 'We found something you might like'": 35,
     "Broadway Direct": 10,
     "AMC Theatres promotions": 20,
@@ -132,7 +132,7 @@
     "Caesars Sportsbook promotions": 3,
     "DoorDash promotions": 13,
     "Mighty Quinn's BBQ": 10,
-    "BE LOVE apparel": 7,
+    "BE LOVE apparel": 8,
     "Booking.com campaigns": 12,
     "Bezel watch emails": 110,
     "EveryWatch": 14,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-11T02:40:17Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-11T02:40:33Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-12-18T19:29:33Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-18T18:59:29Z",
+  "last_run": "2026-12-18T19:29:33Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
-  "last_moved": 0
+  "last_scanned": 4,
+  "last_moved": 2
 }
