@@ -1,5 +1,5 @@
 {
-  "total_moved": 2558,
+  "total_moved": 2561,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -42,7 +42,7 @@
     "Fake State Farm (brand name from a non-State Farm domain)": 6,
     "BuyMoreStore spam (libertyroofing, ...)": 2,
     "Fake State Farm (dearhunk.com)": 1,
-    "Throwaway shop-domain spam (naming pattern)": 221,
+    "Throwaway shop-domain spam (naming pattern)": 222,
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
@@ -121,7 +121,7 @@
     "VehicleProtection / auto warranty spam (by name)": 1,
     "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
     "Pattern: sender shows a name but no email address": 20,
-    "Throwaway junk domains (Dec 15 batch, from deleted mail)": 46,
+    "Throwaway junk domains (Dec 15 batch, from deleted mail)": 47,
     "Amazon 'We found something you might like'": 35,
     "Broadway Direct": 10,
     "AMC Theatres promotions": 20,
@@ -140,17 +140,11 @@
     "Bloomberg subscription offers": 34,
     "Hashtalk by Sankalp (Substack)": 1,
     "PieCaken Bakeshop": 1,
-    "AlphaSignal": 20,
+    "AlphaSignal": 21,
     "Michael Burry (Substack)": 9,
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-10T23:09:47Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-10T23:39:51Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 1181,
       "ok": true
+    },
+    {
+      "t": "2026-12-18T15:58:48Z",
+      "moved": 3,
+      "scanned": 6,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-18T15:28:31Z",
+  "last_run": "2026-12-18T15:58:48Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1181,
-  "last_moved": 0
+  "last_scanned": 6,
+  "last_moved": 3
 }
