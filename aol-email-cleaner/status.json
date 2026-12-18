@@ -1,5 +1,5 @@
 {
-  "total_moved": 2550,
+  "total_moved": 2552,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -103,7 +103,7 @@
     "Fake order receipt (Linda Palladino)": 1,
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 3,
-    "Upwork": 20,
+    "Upwork": 21,
     "Pattern: sender name ends in '..' or '!!'": 38,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 15,
@@ -122,7 +122,7 @@
     "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
     "Pattern: sender shows a name but no email address": 20,
     "Throwaway junk domains (Dec 15 batch, from deleted mail)": 45,
-    "Amazon 'We found something you might like'": 34,
+    "Amazon 'We found something you might like'": 35,
     "Broadway Direct": 10,
     "AMC Theatres promotions": 20,
     "Hilton Honors promotions": 28,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-10T15:37:25Z",
-      "moved": 0,
-      "scanned": 4,
-      "ok": true
-    },
     {
       "t": "2026-12-10T16:07:31Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-18T05:25:16Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-18T04:55:13Z",
+  "last_run": "2026-12-18T05:25:16Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
