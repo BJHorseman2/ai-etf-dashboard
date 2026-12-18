@@ -1,5 +1,5 @@
 {
-  "total_moved": 2563,
+  "total_moved": 2565,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -110,7 +110,7 @@
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 61,
     "Pattern: sender name joins words with an underscore": 16,
     "Twisted Willow Wellness": 8,
-    "Pattern: a store's name used as the mailbox on an unrelated domain": 5,
+    "Pattern: a store's name used as the mailbox on an unrelated domain": 6,
     "Envato Market": 4,
     "Throwaway junk domains (Nov 27 batch)": 13,
     "Navien feedback survey (Birdeye)": 2,
@@ -139,18 +139,12 @@
     "Amazon Business promotions": 12,
     "Bloomberg subscription offers": 34,
     "Hashtalk by Sankalp (Substack)": 1,
-    "PieCaken Bakeshop": 1,
+    "PieCaken Bakeshop": 2,
     "AlphaSignal": 21,
     "Michael Burry (Substack)": 9,
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-11T00:09:55Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-11T00:39:59Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 2,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-18T16:59:07Z",
+      "moved": 2,
+      "scanned": 5,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-18T16:28:59Z",
+  "last_run": "2026-12-18T16:59:07Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 3,
+  "last_scanned": 5,
   "last_moved": 2
 }
