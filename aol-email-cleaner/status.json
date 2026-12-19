@@ -1,9 +1,9 @@
 {
-  "total_moved": 2579,
+  "total_moved": 2580,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 419,
+    "The Economist Today": 420,
     "AI Automation Agency Hub (Skool)": 44,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-11T18:14:57Z",
-      "moved": 0,
-      "scanned": 4,
-      "ok": true
-    },
     {
       "t": "2026-12-11T18:45:02Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-19T11:34:09Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-19T11:04:05Z",
+  "last_run": "2026-12-19T11:34:09Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 1
 }
