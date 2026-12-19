@@ -1,9 +1,9 @@
 {
-  "total_moved": 2587,
+  "total_moved": 2589,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 421,
+    "The Economist Today": 422,
     "AI Automation Agency Hub (Skool)": 44,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -107,7 +107,7 @@
     "Pattern: sender name ends in '..' or '!!'": 39,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 15,
-    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 62,
+    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 63,
     "Pattern: sender name joins words with an underscore": 17,
     "Twisted Willow Wellness": 8,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 6,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-12T00:46:30Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-12T01:16:34Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-19T17:36:16Z",
+      "moved": 2,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-19T17:06:12Z",
+  "last_run": "2026-12-19T17:36:16Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 2,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 2
 }
