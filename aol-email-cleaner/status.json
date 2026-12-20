@@ -146,12 +146,6 @@
   },
   "history": [
     {
-      "t": "2026-12-13T01:52:42Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
-    {
       "t": "2026-12-13T02:22:45Z",
       "moved": 0,
       "scanned": 1,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-12-20T22:43:59Z",
+      "moved": 0,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-20T22:13:55Z",
+  "last_run": "2026-12-20T22:43:59Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
+  "last_scanned": 3,
   "last_moved": 0
 }
