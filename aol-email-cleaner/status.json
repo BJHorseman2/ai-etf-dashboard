@@ -1,5 +1,5 @@
 {
-  "total_moved": 2599,
+  "total_moved": 2600,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -137,7 +137,7 @@
     "Bezel watch emails": 113,
     "EveryWatch": 14,
     "Amazon Business promotions": 12,
-    "Bloomberg subscription offers": 34,
+    "Bloomberg subscription offers": 35,
     "Hashtalk by Sankalp (Substack)": 1,
     "PieCaken Bakeshop": 2,
     "AlphaSignal": 21,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-12T17:20:36Z",
-      "moved": 1,
-      "scanned": 3,
-      "ok": true
-    },
     {
       "t": "2026-12-12T17:50:41Z",
       "moved": 0,
@@ -2544,9 +2538,15 @@
       "moved": 1,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-20T13:41:59Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-20T13:11:52Z",
+  "last_run": "2026-12-20T13:41:59Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
