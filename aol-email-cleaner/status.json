@@ -1,9 +1,9 @@
 {
-  "total_moved": 2602,
+  "total_moved": 2604,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 426,
+    "The Economist Today": 427,
     "AI Automation Agency Hub (Skool)": 44,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -125,7 +125,7 @@
     "Amazon 'We found something you might like'": 37,
     "Broadway Direct": 11,
     "AMC Theatres promotions": 20,
-    "Hilton Honors promotions": 29,
+    "Hilton Honors promotions": 30,
     "Intro": 72,
     "Kilo newsletter": 8,
     "American Airlines AAdvantage promotions": 45,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-12T22:21:44Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-12T22:51:48Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-20T18:43:12Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-20T18:13:09Z",
+  "last_run": "2026-12-20T18:43:12Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
