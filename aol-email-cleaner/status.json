@@ -1,5 +1,5 @@
 {
-  "total_moved": 2601,
+  "total_moved": 2602,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -140,17 +140,11 @@
     "Bloomberg subscription offers": 35,
     "Hashtalk by Sankalp (Substack)": 1,
     "PieCaken Bakeshop": 2,
-    "AlphaSignal": 21,
+    "AlphaSignal": 22,
     "Michael Burry (Substack)": 10,
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-12T19:21:20Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-12T19:51:24Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-12-20T16:12:24Z",
+      "moved": 1,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-20T15:42:19Z",
+  "last_run": "2026-12-20T16:12:24Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 1
 }
