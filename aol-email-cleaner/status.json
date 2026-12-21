@@ -1,5 +1,5 @@
 {
-  "total_moved": 2619,
+  "total_moved": 2620,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -110,7 +110,7 @@
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 66,
     "Pattern: sender name joins words with an underscore": 19,
     "Twisted Willow Wellness": 8,
-    "Pattern: a store's name used as the mailbox on an unrelated domain": 6,
+    "Pattern: a store's name used as the mailbox on an unrelated domain": 7,
     "Envato Market": 4,
     "Throwaway junk domains (Nov 27 batch)": 13,
     "Navien feedback survey (Birdeye)": 2,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 8
   },
   "history": [
-    {
-      "t": "2026-12-13T16:56:23Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-13T17:26:27Z",
       "moved": 0,
@@ -2544,9 +2538,15 @@
       "moved": 1,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-21T13:47:58Z",
+      "moved": 1,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-21T13:17:52Z",
+  "last_run": "2026-12-21T13:47:58Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
