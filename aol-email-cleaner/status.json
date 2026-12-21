@@ -146,6 +146,60 @@
   },
   "history": [
     {
+      "t": "2026-12-13T23:27:48Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
+    },
+    {
+      "t": "2026-12-13T23:57:54Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
+      "t": "2026-12-14T00:27:58Z",
+      "moved": 0,
+      "scanned": 1,
+      "ok": true
+    },
+    {
+      "t": "2026-12-14T00:58:02Z",
+      "moved": 0,
+      "scanned": 1,
+      "ok": true
+    },
+    {
+      "t": "2026-12-14T00:58:20Z",
+      "moved": 0,
+      "scanned": 1341,
+      "ok": true
+    },
+    {
+      "t": "2026-12-14T01:28:36Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
+      "t": "2026-12-14T01:58:39Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
+      "t": "2026-12-14T02:28:43Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
+      "t": "2026-12-14T02:58:46Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
       "t": "2026-12-14T03:28:50Z",
       "moved": 0,
       "scanned": 2,
@@ -2486,70 +2540,16 @@
       "ok": true
     },
     {
-      "t": "2026-12-21T19:20:13Z",
-      "moved": 1,
-      "scanned": 1,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T19:50:20Z",
+      "t": "2026-12-21T23:51:17Z",
       "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T20:20:24Z",
-      "moved": 2,
-      "scanned": 2,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T20:50:30Z",
-      "moved": 3,
-      "scanned": 3,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T21:20:39Z",
-      "moved": 1,
-      "scanned": 4,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T21:50:45Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T22:20:49Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T22:50:54Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T23:20:58Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
-    {
-      "t": "2026-12-21T23:51:01Z",
-      "moved": 0,
-      "scanned": 0,
+      "scanned": 1173,
       "ok": true
     }
   ],
-  "last_run": "2026-12-21T23:51:01Z",
+  "last_run": "2026-12-21T23:51:17Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
+  "last_scanned": 1173,
   "last_moved": 0
 }
