@@ -1,5 +1,5 @@
 {
-  "total_moved": 2646,
+  "total_moved": 2649,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -128,16 +128,16 @@
     "Hilton Honors promotions": 30,
     "Intro": 72,
     "Kilo newsletter": 8,
-    "American Airlines AAdvantage promotions": 45,
+    "American Airlines AAdvantage promotions": 46,
     "Caesars Sportsbook promotions": 3,
-    "DoorDash promotions": 14,
+    "DoorDash promotions": 15,
     "Mighty Quinn's BBQ": 11,
     "BE LOVE apparel": 8,
     "Booking.com campaigns": 12,
     "Bezel watch emails": 118,
     "EveryWatch": 15,
     "Amazon Business promotions": 13,
-    "Bloomberg subscription offers": 35,
+    "Bloomberg subscription offers": 36,
     "Hashtalk by Sankalp (Substack)": 2,
     "PieCaken Bakeshop": 2,
     "AlphaSignal": 24,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 9
   },
   "history": [
-    {
-      "t": "2026-12-14T17:02:38Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-14T17:32:41Z",
       "moved": 1,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-22T18:26:31Z",
+      "moved": 3,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-22T17:56:27Z",
+  "last_run": "2026-12-22T18:26:31Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 3,
-  "last_moved": 0
+  "last_moved": 3
 }
