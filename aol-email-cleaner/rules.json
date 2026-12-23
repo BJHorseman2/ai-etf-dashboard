@@ -1207,8 +1207,8 @@
     },
     {
       "id": "name-trailing-dot-word",
-      "label": "Pattern: sender name ends with a full word and a dot",
-      "display_name_regex": "[A-Za-z]{6,}\\.\\s*$",
+      "label": "Pattern: sender name ends with a word and a dot",
+      "display_name_regex": "[A-Za-z]{4,}(?<!Corp)(?<!Bros)(?<!Dept)(?<!Assn)(?<!Assoc)(?<!Mfrs)\\.\\s*$",
       "from_domain_not_in": [
         "gmail.com",
         "googlemail.com",
@@ -1236,7 +1236,7 @@
     {
       "id": "name-capital-i-for-l",
       "label": "Pattern: capital I standing in for a lowercase L inside a word",
-      "display_name_regex": "[a-z](?<!Mc)(?<!Mac)I(?!n(?![a-z]))[a-z]|\\b[BCFGPS]I[aeiou][a-z]+",
+      "display_name_regex": "[a-z](?<!Mc)(?<!Mac)I(?!n(?![a-z]))[a-z]|\\b[BCFGPS]I[aeiou][a-z]+|[a-z]{3,}I\\b",
       "from_domain_not_in": [
         "gmail.com",
         "googlemail.com",
@@ -1382,6 +1382,35 @@
       "id": "icebreaker",
       "label": "Icebreaker updates",
       "from_email": "updates@icebreaker.xyz"
+    },
+    {
+      "id": "forged-message-id",
+      "label": "Structure: forged message ID (random letters on a made-up ending)",
+      "structure": "forged_message_id"
+    },
+    {
+      "id": "unrelated-return-path",
+      "label": "Structure: bounce address on a domain unrelated to the sender",
+      "structure": "unrelated_return_path"
+    },
+    {
+      "id": "name-broken-encoding",
+      "label": "Pattern: sender name is garbled encoding",
+      "display_name_regex": "==r|(=[0-9A-F]{2}){2}"
+    },
+    {
+      "id": "subject-broken-encoding",
+      "label": "Pattern: subject is garbled encoding",
+      "subject_regex": "==r=|(=[0-9A-F]{2}){3}"
+    },
+    {
+      "id": "junk-domains-dec23",
+      "label": "Affiliate-offer senders (Dec 23 batch)",
+      "from_domain_in": [
+        "awideproductcollection.com",
+        "choicesmadesimple.com",
+        "royalnestle.com"
+      ]
     }
   ]
 }

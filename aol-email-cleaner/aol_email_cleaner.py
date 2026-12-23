@@ -191,6 +191,8 @@ def match_rule(rule, ctx):
       listed — for brand impersonation: the brand's name from a domain the
       brand does not own.
     - subject_regex: case-insensitive regex on the decoded Subject.
+    - structure: a structural_flags() sign that must be present
+      ("forged_message_id" or "unrelated_return_path").
     - from_regex: case-insensitive regex on the full From address (for
       families of throwaway domains that follow a naming formula).
 
@@ -227,8 +229,11 @@ def match_rule(rule, ctx):
     att_types = [t.lower() for t in rule.get("attachment_types_any", [])]
     att_name_re = rule.get("attachment_name_regex", "")
 
+    structure = rule.get("structure", "")
+    if structure and structure not in ctx.get("flags", ()):
+        return False
     if not (want_email or want_name or want_domains or subject_re or from_re
-            or name_re
+            or name_re or structure
             or body_all or body_any or body_groups or body_re
             or max_text is not None or att_types or att_name_re):
         return False  # from_domain_not_in alone is never a rule
@@ -349,6 +354,97 @@ def message_text(msg, lower=True):
     return re.sub(r"\n\s*\n+", "\n", text).strip()
 
 
+# Return-Path domains of mainstream bulk-mail services, which legitimately
+# differ from the visible sender's domain.
+BULK_SERVICE_DOMAINS = (
+    "amazonses.com", "sendgrid.net", "sparkpostmail.com", "sparkpostmail1.com",
+    "mailgun.org", "mandrillapp.com", "mcsv.net", "rsgsv.net", "mcdlv.net",
+    "constantcontact.com", "ccsend.com", "mktomail.com", "mktdns.com",
+    "hubspotemail.net", "klaviyomail.com", "sendinblue.com", "brevo.com",
+    "mailjet.com", "mtasv.net", "mlsend.com", "e2ma.net", "createsend.com",
+    "cmail19.com", "cmail20.com", "convertkit-mail.com", "convertkit-mail2.com",
+    "beehiiv.com", "substack.com", "google.com", "googlegroups.com",
+    "outlook.com", "exacttarget.com", "salesforce.com", "proxyvote.com",
+    "broadridge.net", "govdelivery.com", "messagingfabric.com", "zendesk.com",
+    "intercom-mail.com", "customeriomail.com", "postmarkapp.com", "shopifyemail.com",
+    "squarespace-mail.com", "campaign-archive.com", "icontact.com", "aweber.com",
+    "activehosted.com", "acems1.com", "emsend.com", "emailsrvr.com", "pphosted.com",
+    "messagelabs.com", "mimecast.com", "secureserver.net", "yahoo.com", "aol.com",
+    "icloud.com", "apple.com", "privaterelay.appleid.com", "medallia.com",
+    "bounce.linkedin.com", "facebookmail.com", "mailchimpapp.net", "smtp.com",
+    "sailthru.com", "iterable.com", "braze.com", "cheetahmail.com", "epsilon.com",
+    "responsys.net", "rsys2.com", "rsys5.com", "bluehornet.com", "listrak.com",
+    "omnisend.com", "drip.com", "flodesk.com", "ghost.io", "elasticemail.com",
+    "socketlabs.com", "pepipost.com", "netcorecloud.net", "zohomail.com",
+    "zoho.com", "freshdesk.com", "helpscout.net", "frontapp.com", "toasttab.com",
+    "squareup.com", "paypal.com", "stripe.com", "docusign.net", "adobesign.com",
+)
+_REAL_3_TLDS = set("com net org edu gov mil biz xyz app dev pro top int vip one fun art "
+                   "icu ltd nyc bot inc llc tel cat".split())
+
+
+def _hall(headers, name):
+    """All values of a header from a Message or a plain dict (tests)."""
+    if hasattr(headers, "get_all"):
+        return [str(v) for v in (headers.get_all(name) or [])]
+    v = headers.get(name)
+    return [v] if v else []
+
+
+def _registrable(domain):
+    parts = (domain or "").lower().strip(".").split(".")
+    if len(parts) >= 3 and len(parts[-1]) == 2 and parts[-2] in (
+            "co", "com", "org", "net", "gov", "ac", "edu"):
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:])
+
+
+def _addr_domain(value):
+    m = re.search(r"@([A-Za-z0-9.-]+)", value or "")
+    return m.group(1).lower().strip(".") if m else ""
+
+
+def structural_flags(headers, from_addr):
+    """Deterministic signs of mail-merge spam infrastructure, read from the
+    transport headers rather than from anything the sender chose to display.
+
+    forged_message_id      the Message-ID's host is random letters on a
+                           made-up three-letter ending (e.g. gefmsg.wph).
+    unrelated_return_path  bounces go to a domain that is neither the
+                           sender's, nor one that DKIM-signed the message,
+                           nor a mainstream bulk-mail service (or there is
+                           no bounce address at all) - and the message came
+                           straight from the sending box (two hops or fewer)
+                           or carries the long-obsolete DomainKey-Signature.
+    Only evaluated for messages that carry Received headers, i.e. real mail."""
+    flags = set()
+    received = _hall(headers, "Received")
+    if not received:
+        return flags
+    local = from_addr.split("@")[0]
+    mid = _addr_domain(" ".join(_hall(headers, "Message-ID")))
+    m = re.fullmatch(r"[a-z]{5,8}\.([a-z]{3})", mid)
+    if m and m.group(1) not in _REAL_3_TLDS:
+        flags.add("forged_message_id")
+    if re.match(r"(mailer-daemon|postmaster)$", local) or not from_addr:
+        return flags
+    from_dom = from_addr.rsplit("@", 1)[-1]
+    rp_raw = " ".join(_hall(headers, "Return-Path"))
+    rp = _addr_domain(rp_raw)
+    dkim = set(_registrable(d) for d in re.findall(
+        r"\bd=([A-Za-z0-9.-]+)", " ".join(_hall(headers, "DKIM-Signature"))))
+    if rp:
+        unrelated = (_registrable(rp) != _registrable(from_dom)
+                     and _registrable(rp) not in dkim
+                     and not domain_in(rp, BULK_SERVICE_DOMAINS))
+    else:
+        unrelated = True
+    direct = len(received) <= 2 or bool(_hall(headers, "DomainKey-Signature"))
+    if unrelated and direct and not domain_in(from_dom, FREEMAIL_DOMAINS):
+        flags.add("unrelated_return_path")
+    return flags
+
+
 def find_matching_rule(rules, msg_headers, get_msg=lambda: None, get_body=None):
     """get_msg lazily returns the parsed full message (or None); get_body may
     override the text source (used by tests)."""
@@ -382,6 +478,7 @@ def find_matching_rule(rules, msg_headers, get_msg=lambda: None, get_body=None):
         "subject": decode_header_str(msg_headers.get("Subject", "")).strip(),
         "get_body": cached_body,
         "get_attachments": cached_attachments,
+        "flags": structural_flags(msg_headers, from_addr),
     }
     for rule in rules:
         if match_rule(rule, ctx):
@@ -414,7 +511,7 @@ def ensure_folder(conn, folder):
         log('folder: created "%s"' % folder)
 
 
-HEADER_FIELDS = "(UID BODY.PEEK[HEADER.FIELDS (FROM REPLY-TO SUBJECT DATE LIST-UNSUBSCRIBE)])"
+HEADER_FIELDS = "(UID BODY.PEEK[HEADER])"  # full headers: structural rules need Return-Path, Message-ID, DKIM
 FETCH_CHUNK = 200  # UIDs per bulk FETCH / processing batch
 
 
@@ -1123,6 +1220,11 @@ TEST_CASES = [
     ("Blue Lume GIasses <a@brand-new.example>", "", "name-capital-i-for-l"),
     ("Kendra <k@cozylivingspot.info>", "", "junk-tld-keyword-domain"),
     ("LinkedIn <jobs-noreply@linkedin.com>", "", None),
+    ("BlueLume.OpticaI <a@brand-new.example>", "", "name-capital-i-for-l"),
+    ("CamTrackPro - Holiday Sale. <a@brand-new.example>", "", "name-trailing-dot-word"),
+    ("T-Mo==rbil==re ==rOffe==rrs <a@brand-new.example>", "", "name-broken-encoding"),
+    ("CAR INSURANCE Quotes <deals@awideproductcollection.com>", "", "junk-domains-dec23"),
+    ("OpenAI <noreply@tm.openai.com>", "", None),
     ("Amazon.com <auto-confirm@amazon.com>", "Your Amazon.com order", None),
     ("AlphaSignal <briefing@alphasignal.ai>", "x", "alphasignal"),
     ("The Pragmatic Engineer <pragmaticengineer+the-pulse@substack.com>", "x", "pragmatic-engineer-substack"),
@@ -1296,6 +1398,30 @@ get in touch with our customer service to cancel your annual subscription and re
 <p>Tech Support Team<br>GeekSquad Inc.</p></body></html>"""
 
 # (From header, Subject, raw body, expected rule id or None)
+STRUCT_TEST_CASES = [
+    # (raw headers, expected rule id)
+    ("Received: from x\nReceived: from y\nFrom: ALDI <m@lewcome.org>\nReturn-Path: <b@adaway.org>\n"
+     "Message-ID: <1@nkqjll.kbn>\nDKIM-Signature: v=1; d=lewcome.org; s=a\nSubject: Recipes\n\n", "forged-message-id"),
+    ("Received: from x\nReceived: from y\nFrom: The Guardian <n@closejbq.com>\n"
+     "Return-Path: <a@vz.anarchicsparrow.com>\nMessage-ID: <1@closejbq.com>\n"
+     "DKIM-Signature: v=1; d=closejbq.com; s=a\nSubject: Five tech predictions\n\n", "unrelated-return-path"),
+    ("Received: from x\nReceived: from y\nFrom: Hollister <h@wlscourt.com>\nMessage-ID: <1@wlscourt.com>\n"
+     "DKIM-Signature: v=1; d=wlscourt.com; s=a\nSubject: LAST DAY\n\n", "unrelated-return-path"),
+    ("Received: from x\nReceived: from y\nFrom: Westchester Tennis Center <f@shared1.ccsend.com>\n"
+     "Return-Path: <a@in.constantcontact.com>\nMessage-ID: <1@synd.ccsend.com>\n"
+     "DKIM-Signature: v=1; d=auth.ccsend.com; s=a\nSubject: Camp\n\n", None),
+    ("Received: from x\nReceived: from y\nFrom: Apple <no_reply@email.apple.com>\n"
+     "Return-Path: <b@email.apple.com>\nMessage-ID: <1@email.apple.com>\nSubject: Your receipt\n\n", None),
+    ("Received: from x\nReceived: from y\nReceived: from z\nFrom: Streamlit team <s@snowflake.com>\n"
+     "Return-Path: <b@potomac1050.mktomail.com>\nMessage-ID: <1@x>\n"
+     "DKIM-Signature: v=1; d=snowflake.com; s=a\nSubject: news\n\n", None),
+    ("Received: from x\nFrom: Mail Delivery <MAILER-DAEMON@aol.com>\nMessage-ID: <1@aol.com>\nSubject: Failure\n\n", None),
+    ("Received: from x\nReceived: from y\nFrom: Old Friend <pal@gmail.com>\nReturn-Path: <pal@gmail.com>\n"
+     "Message-ID: <CAF1@mail.gmail.com>\nSubject: hi\n\n", None),
+    ("Received: from x\nReceived: from y\nFrom: GitHub <notifications@github.com>\n"
+     "Return-Path: <noreply@github.com>\nMessage-ID: <a/b@github.com>\nSubject: Run failed\n\n", None),
+]
+
 BODY_TEST_CASES = [
     ("Bezel <team@getbezel.com>", "You've Received an Offer | Explorer II 42 / White", "", None),
     ("Bezel <team@getbezel.com>", "Your Rolex is live on Bezel!", "", None),
@@ -1415,6 +1541,14 @@ def self_test():
         if got != expected:
             failures += 1
         print("%s  From=%-55s expected=%-28s got=%s" % (status, from_h, expected, got))
+    for raw, expected in STRUCT_TEST_CASES:
+        h = email.message_from_string(raw)
+        rule = find_matching_rule(rules, h)
+        got = rule["id"] if rule else None
+        status = "PASS" if got == expected else "FAIL"
+        if got != expected:
+            failures += 1
+        print("%s  From=%-55s expected=%-28s got=%s  [struct]" % (status, h["From"], expected, got))
     for from_h, subject, body, expected in BODY_TEST_CASES:
         msg = email.message_from_string(body, policy=email.policy.default)
         msg.set_type("text/html")
@@ -1426,7 +1560,7 @@ def self_test():
         if got != expected:
             failures += 1
         print("%s  From=%-55s expected=%-28s got=%s  [body]" % (status, from_h, expected, got))
-    total = len(TEST_CASES) + len(BODY_TEST_CASES) + len(MIME_TEST_CASES()) + 1
+    total = len(TEST_CASES) + len(STRUCT_TEST_CASES) + len(BODY_TEST_CASES) + len(MIME_TEST_CASES()) + 1
     print("\n%d/%d passed" % (total - failures, total))
     return 0 if failures == 0 else 1
 
