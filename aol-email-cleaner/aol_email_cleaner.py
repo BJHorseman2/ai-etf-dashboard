@@ -757,6 +757,7 @@ def scan(conn, rules, state, lookback_days, diag=None, inventory=None, on_chunk=
                     "from_addr": from_addr,
                     "subject": decode_header_str(headers.get("Subject", "")).strip(),
                     "date": decode_header_str(headers.get("Date", "")).strip(),
+                    "evidence": header_signals(headers) if rule.get("structure") else "",
                 }))
             elif inventory is not None:
                 i_name, i_addr = parse_addr(headers.get("From", ""))
@@ -899,7 +900,8 @@ def format_report(matches, dry_run, folder):
             "%s -> %s\n  rule:    %s\n  from:    %s <%s>\n  subject: %s\n  date:    %s"
             % (verb, folder, rule.get("label", rule.get("id", "?")),
                info["from_name"] or "(no display name)", info["from_addr"],
-               info["subject"] or "(no subject)", info["date"]))
+               info["subject"] or "(no subject)",
+               info["date"] + (("\n  signals: " + info["evidence"]) if info.get("evidence") else "")))
     return "\n".join(lines)
 
 
