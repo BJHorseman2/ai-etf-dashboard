@@ -378,6 +378,9 @@ BULK_SERVICE_DOMAINS = (
     "socketlabs.com", "pepipost.com", "netcorecloud.net", "zohomail.com",
     "zoho.com", "freshdesk.com", "helpscout.net", "frontapp.com", "toasttab.com",
     "squareup.com", "paypal.com", "stripe.com", "docusign.net", "adobesign.com",
+    "sender-sib.com", "sp2-brevo.net", "brevo.net", "mailin.fr", "icpbounce.com",
+    "icontactmail1.com", "icontactmail2.com", "icontactmail3.com",
+    "icontactmail4.com", "icontactmail5.com", "icontactmail6.com",
 )
 _REAL_3_TLDS = set("com net org edu gov mil biz xyz app dev pro top int vip one fun art "
                    "icu ltd nyc bot inc llc tel cat".split())
@@ -433,9 +436,13 @@ def structural_flags(headers, from_addr):
     rp = _addr_domain(rp_raw)
     dkim = set(_registrable(d) for d in re.findall(
         r"\bd=([A-Za-z0-9.-]+)", " ".join(_hall(headers, "DKIM-Signature"))))
+    # a bulk service's bounce domain matches the host that handed the mail over
+    helo = set(_registrable(x) for x in re.findall(
+        r"\((?:EHLO|HELO) ([A-Za-z0-9.-]+)\)", " ".join(received)))
     if rp:
         unrelated = (_registrable(rp) != _registrable(from_dom)
                      and _registrable(rp) not in dkim
+                     and _registrable(rp) not in helo
                      and not domain_in(rp, BULK_SERVICE_DOMAINS))
     else:
         unrelated = True
@@ -1402,6 +1409,15 @@ get in touch with our customer service to cancel your annual subscription and re
 # (From header, Subject, raw body, expected rule id or None)
 STRUCT_TEST_CASES = [
     # (raw headers, expected rule id)
+    ("Received: from 77.32.148.109 (EHLO ke.d.newesp-example.com)\nReceived: from y\n"
+     "From: Team TranscriptAPI <hello@mail.transcriptapi.com>\nReturn-Path: <b@ke.d.newesp-example.com>\n"
+     "Message-ID: <1@x>\nDKIM-Signature: v=1; d=mail.transcriptapi.com; s=a\nSubject: Maintenance\n\n", None),
+    ("Received: from 1.2.3.4 (EHLO drone105.ral.icpbounce.com)\nReceived: from y\n"
+     "From: ONS Patient Relations <contact@onsmd.com>\nReturn-Path: <b@icontactmail4.com>\n"
+     "Message-ID: <1@x>\nDKIM-Signature: v=1; d=onsmd.com; s=a\nSubject: Seminar\n\n", None),
+    ("Received: from 38.47.191.187 (EHLO madmjr.xyz)\nReceived: from y\nFrom: ShopRite <b@lonerouge.com>\n"
+     "Return-Path: <x@adaway.org>\nMessage-ID: <1@lonerouge.com>\nDKIM-Signature: v=1; d=lonerouge.com; s=a\n"
+     "Subject: Save Big\n\n", "unrelated-return-path"),
     ("Received: from x\nReceived: from y\nFrom: ALDI <m@lewcome.org>\nReturn-Path: <b@adaway.org>\n"
      "Message-ID: <1@nkqjll.kbn>\nDKIM-Signature: v=1; d=lewcome.org; s=a\nSubject: Recipes\n\n", "forged-message-id"),
     ("Received: from x\nReceived: from y\nFrom: The Guardian <n@closejbq.com>\n"
