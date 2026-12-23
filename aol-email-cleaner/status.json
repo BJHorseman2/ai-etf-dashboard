@@ -1,5 +1,5 @@
 {
-  "total_moved": 2759,
+  "total_moved": 2761,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -104,7 +104,7 @@
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 3,
     "Upwork": 22,
-    "Pattern: sender name ends in '..' or '!!'": 41,
+    "Pattern: sender name ends in '..' or '!!'": 42,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 16,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 70,
@@ -143,18 +143,12 @@
     "AlphaSignal": 24,
     "Michael Burry (Substack)": 12,
     "The Pragmatic Engineer (Substack)": 9,
-    "Structure: bounce address on a domain unrelated to the sender": 65,
+    "Structure: bounce address on a domain unrelated to the sender": 66,
     "Structure: forged message ID (random letters on a made-up ending)": 26,
     "Pattern: sender name ends with a word and a dot": 3,
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-15T07:36:29Z",
-      "moved": 2,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-15T08:06:39Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-23T09:32:01Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-23T09:01:57Z",
+  "last_run": "2026-12-23T09:32:01Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
