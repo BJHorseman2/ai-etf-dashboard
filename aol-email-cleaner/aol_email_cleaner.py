@@ -699,8 +699,12 @@ def move_messages(conn, matches, folder):
     return moved
 
 
-LISTING_FIELDS = ("(UID BODY.PEEK[HEADER.FIELDS (FROM REPLY-TO SUBJECT DATE LIST-UNSUBSCRIBE "
-                  "RETURN-PATH MESSAGE-ID AUTHENTICATION-RESULTS SENDER X-MAILER TO)])")
+LISTING_FIELDS = "(UID BODY.PEEK[HEADER])"
+_STD_HEADERS = set("""from to subject date message-id reply-to return-path received mime-version
+content-type content-transfer-encoding list-unsubscribe list-unsubscribe-post dkim-signature
+authentication-results received-spf x-apparently-to x-originating-ip arc-seal arc-message-signature
+arc-authentication-results list-id sender feedback-id precedence content-length cc bcc
+x-ymail-osg x-rocket-received x-yahoofilteredbulk x-ymailisg x-sonic-mf x-sonic-id""".split())
 
 
 def _dom(value):
@@ -710,20 +714,30 @@ def _dom(value):
 
 def header_signals(h):
     """Compact structural fingerprint of a message's headers (diagnostics)."""
-    auth = " ".join((h.get("Authentication-Results", "") or "").split())
+    auth = " ".join(" ".join(h.get_all("Authentication-Results") or []).split())
     bits = []
     for key in ("spf", "dkim", "dmarc"):
         m = re.search(r"\b%s=(\w+)" % key, auth)
         bits.append("%s=%s" % (key, m.group(1) if m else "?"))
-    m = re.search(r"header\.[di]=@?([A-Za-z0-9.-]+)", auth)
-    lu = sorted(set(re.findall(r"https?://([A-Za-z0-9.-]+)", h.get("List-Unsubscribe", "") or ""))
-                | set(d for d in [_dom(h.get("List-Unsubscribe", ""))] if d))
-    to = _dom(h.get("To", ""))
-    return "rp=%s mid=%s dkimd=%s lu=%s %s to=%s xm=%s" % (
+    dk = sorted(set(d.lower() for d in re.findall(
+        r"\bd=([A-Za-z0-9.-]+)", " ".join(h.get_all("DKIM-Signature") or []))))
+    lu_raw = " ".join(h.get_all("List-Unsubscribe") or [])
+    lu = sorted(set(re.findall(r"https?://([A-Za-z0-9.-]+)", lu_raw))
+                | set(re.findall(r"mailto:[^@>]*@([A-Za-z0-9.-]+)", lu_raw)))
+    recv = h.get_all("Received") or []
+    ext = ""
+    for r in recv:  # first hop that names an outside host
+        r1 = " ".join(r.split())
+        m = re.match(r"from (\S+) \(?([^)]*)\)?", r1)
+        if m and not re.search(r"yahoo|aol\.|127\.0\.0\.1|^10\.", m.group(1) + " " + m.group(2)):
+            ext = (m.group(1) + " " + m.group(2))[:70]
+            break
+    extra = sorted(set(k.lower() for k in h.keys()) - _STD_HEADERS)
+    return "rp=%s mid=%s dkimd=%s lu=%s %s nrecv=%d recv=[%s] to=%s xh=%s" % (
         _dom(h.get("Return-Path", "")) or "-", _dom(h.get("Message-ID", "")) or "-",
-        m.group(1).lower() if m else "-", ",".join(lu)[:80] or "-", " ".join(bits),
-        to or ("none" if not h.get("To") else "odd"),
-        (decode_header_str(h.get("X-Mailer", "")) or "-")[:25])
+        ",".join(dk) or "-", ",".join(lu)[:90] or "-", " ".join(bits), len(recv), ext,
+        _dom(h.get("To", "")) or ("none" if not h.get("To") else "odd"),
+        ",".join(extra)[:160] or "-")
 
 
 def junk_folder_listing(conn, rules, limit=700):
@@ -743,7 +757,7 @@ def junk_folder_listing(conn, rules, limit=700):
             names.append(m.group(1) or m.group(2))
     out.append("folders: " + " | ".join(names))
     for name in names:
-        if not re.search(r"^inbox$|spam|bulk|junk|trash|delet", name, re.I):
+        if not re.search(r"^inbox$|^spam$|trash", name, re.I):
             continue
         typ, _ = conn.select('"%s"' % name, readonly=True)
         if typ != "OK":
