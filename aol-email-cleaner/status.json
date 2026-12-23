@@ -1,5 +1,5 @@
 {
-  "total_moved": 1137,
+  "total_moved": 1231,
   "totals_by_rule": {
     "The Prof G Pod": 2,
     "NBA Top Shot": 25,
@@ -86,7 +86,7 @@
     "Envato Market": 3,
     "Throwaway junk domains (Nov 27 batch)": 4,
     "Navien feedback survey (Birdeye)": 1,
-    "Pattern: capital I standing in for a lowercase L inside a word": 7,
+    "Pattern: capital I standing in for a lowercase L inside a word": 8,
     "Pattern: sender name ends with a full word and a dot": 9,
     "VehicleProtection / auto warranty spam (by name)": 1,
     "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
@@ -112,7 +112,11 @@
     "PieCaken Bakeshop": 1,
     "AlphaSignal": 17,
     "Michael Burry (Substack)": 6,
-    "The Pragmatic Engineer (Substack)": 5
+    "The Pragmatic Engineer (Substack)": 5,
+    "Structure: bounce address on a domain unrelated to the sender": 62,
+    "Structure: forged message ID (random letters on a made-up ending)": 26,
+    "Pattern: sender name ends with a word and a dot": 3,
+    "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
     {
@@ -306,12 +310,18 @@
       "moved": 437,
       "scanned": 6043,
       "ok": true
+    },
+    {
+      "t": "2026-12-23T02:25:41Z",
+      "moved": 94,
+      "scanned": 5788,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-15T00:52:32Z",
+  "last_run": "2026-12-23T02:25:41Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 6043,
-  "last_moved": 437
+  "last_scanned": 5788,
+  "last_moved": 94
 }
