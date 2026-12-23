@@ -1,5 +1,5 @@
 {
-  "total_moved": 2767,
+  "total_moved": 2769,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -104,7 +104,7 @@
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 3,
     "Upwork": 22,
-    "Pattern: sender name ends in '..' or '!!'": 42,
+    "Pattern: sender name ends in '..' or '!!'": 43,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 16,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 71,
@@ -136,7 +136,7 @@
     "Booking.com campaigns": 12,
     "Bezel watch emails": 120,
     "EveryWatch": 15,
-    "Amazon Business promotions": 13,
+    "Amazon Business promotions": 14,
     "Bloomberg subscription offers": 37,
     "Hashtalk by Sankalp (Substack)": 2,
     "PieCaken Bakeshop": 2,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-15T14:08:22Z",
-      "moved": 1,
-      "scanned": 4,
-      "ok": true
-    },
     {
       "t": "2026-12-15T14:38:29Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-12-23T16:04:44Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-23T15:34:40Z",
+  "last_run": "2026-12-23T16:04:44Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
