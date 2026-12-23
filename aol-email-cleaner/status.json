@@ -1,5 +1,5 @@
 {
-  "total_moved": 2655,
+  "total_moved": 2656,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -46,7 +46,7 @@
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
-    "Personal - Loan spam (by name)": 3,
+    "Personal - Loan spam (by name)": 4,
     "Fake invoice scam (Philip M. Lawson)": 1,
     "MetalRoofing spam (by name)": 10,
     "ShopDirectly spam (Globe Life)": 3,
@@ -145,12 +145,6 @@
     "The Pragmatic Engineer (Substack)": 9
   },
   "history": [
-    {
-      "t": "2026-12-14T23:04:03Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-14T23:34:07Z",
       "moved": 0,
@@ -2544,12 +2538,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-23T00:28:10Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-22T23:58:06Z",
+  "last_run": "2026-12-23T00:28:10Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 1,
+  "last_moved": 1
 }
