@@ -1,5 +1,5 @@
 {
-  "total_moved": 2765,
+  "total_moved": 2767,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -134,13 +134,13 @@
     "Mighty Quinn's BBQ": 11,
     "BE LOVE apparel": 8,
     "Booking.com campaigns": 12,
-    "Bezel watch emails": 119,
+    "Bezel watch emails": 120,
     "EveryWatch": 15,
     "Amazon Business promotions": 13,
     "Bloomberg subscription offers": 37,
     "Hashtalk by Sankalp (Substack)": 2,
     "PieCaken Bakeshop": 2,
-    "AlphaSignal": 24,
+    "AlphaSignal": 25,
     "Michael Burry (Substack)": 12,
     "The Pragmatic Engineer (Substack)": 10,
     "Structure: bounce address on a domain unrelated to the sender": 67,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-15T13:08:12Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-15T13:38:18Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-23T15:04:33Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-23T14:34:29Z",
+  "last_run": "2026-12-23T15:04:33Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 4,
+  "last_moved": 2
 }
