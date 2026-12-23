@@ -699,11 +699,39 @@ def move_messages(conn, matches, folder):
     return moved
 
 
+LISTING_FIELDS = ("(UID BODY.PEEK[HEADER.FIELDS (FROM REPLY-TO SUBJECT DATE LIST-UNSUBSCRIBE "
+                  "RETURN-PATH MESSAGE-ID AUTHENTICATION-RESULTS SENDER X-MAILER TO)])")
+
+
+def _dom(value):
+    m = re.search(r"@([A-Za-z0-9.-]+)", value or "")
+    return m.group(1).lower().strip(".") if m else ""
+
+
+def header_signals(h):
+    """Compact structural fingerprint of a message's headers (diagnostics)."""
+    auth = " ".join((h.get("Authentication-Results", "") or "").split())
+    bits = []
+    for key in ("spf", "dkim", "dmarc"):
+        m = re.search(r"\b%s=(\w+)" % key, auth)
+        bits.append("%s=%s" % (key, m.group(1) if m else "?"))
+    m = re.search(r"header\.[di]=@?([A-Za-z0-9.-]+)", auth)
+    lu = sorted(set(re.findall(r"https?://([A-Za-z0-9.-]+)", h.get("List-Unsubscribe", "") or ""))
+                | set(d for d in [_dom(h.get("List-Unsubscribe", ""))] if d))
+    to = _dom(h.get("To", ""))
+    return "rp=%s mid=%s dkimd=%s lu=%s %s to=%s xm=%s" % (
+        _dom(h.get("Return-Path", "")) or "-", _dom(h.get("Message-ID", "")) or "-",
+        m.group(1).lower() if m else "-", ",".join(lu)[:80] or "-", " ".join(bits),
+        to or ("none" if not h.get("To") else "odd"),
+        (decode_header_str(h.get("X-Mailer", "")) or "-")[:25])
+
+
 def junk_folder_listing(conn, rules, limit=700):
     """Dry-run aid: list the newest messages (by UID, i.e. by arrival in the
-    folder) of every spam/bulk/junk folder, noting which rule, if any, would
-    already catch each one. Lets the operator see what the owner filed as
-    junk by hand."""
+    folder) of the inbox and every spam/bulk/junk/trash folder, noting which
+    rule, if any, would catch each one, with a structural header fingerprint.
+    Lets the operator see what the owner filed as junk by hand and what
+    unmatched mail has in common."""
     out = []
     typ, data = conn.list()
     names = []
@@ -715,7 +743,7 @@ def junk_folder_listing(conn, rules, limit=700):
             names.append(m.group(1) or m.group(2))
     out.append("folders: " + " | ".join(names))
     for name in names:
-        if not re.search(r"spam|bulk|junk|trash|delet", name, re.I):
+        if not re.search(r"^inbox$|spam|bulk|junk|trash|delet", name, re.I):
             continue
         typ, _ = conn.select('"%s"' % name, readonly=True)
         if typ != "OK":
@@ -723,12 +751,19 @@ def junk_folder_listing(conn, rules, limit=700):
             continue
         typ, data = conn.uid("SEARCH", None, "ALL")
         uids = [u for u in (data[0].split() if typ == "OK" and data and data[0] else []) if u]
-        out.append("== %s: %d message(s), newest %d shown (uid | rule | from | date | subject)"
-                   % (name, len(uids), min(limit, len(uids))))
-        uids = uids[-limit:]
+        lim = limit if re.search(r"^inbox$|trash", name, re.I) else 250
+        out.append("== %s: %d message(s), newest %d shown (uid | rule | from | date | subject | signals)"
+                   % (name, len(uids), min(lim, len(uids))))
+        uids = uids[-lim:]
         for start in range(0, len(uids), FETCH_CHUNK):
             chunk = uids[start:start + FETCH_CHUNK]
-            hdrs = fetch_headers_bulk(conn, chunk)
+            hdrs = {}
+            try:
+                typ, data = conn.uid("FETCH", b",".join(chunk), LISTING_FIELDS)
+                if typ == "OK":
+                    hdrs = parse_bulk_fetch(data)
+            except imaplib.IMAP4.error:
+                pass
             for uid in chunk:
                 h = hdrs.get(uid)
                 if h is None:
@@ -736,11 +771,12 @@ def junk_folder_listing(conn, rules, limit=700):
                 rule = find_matching_rule(rules, h)
                 name_, addr = parse_addr(h.get("From", ""))
                 rt = parse_addr(h.get("Reply-To", ""))[1] if h.get("Reply-To") else ""
-                out.append("%s | %s | %s <%s>%s | %s | %s" % (
+                out.append("%s | %s | %s <%s>%s | %s | %s | %s" % (
                     uid.decode(), rule.get("id") if rule else "-", name_, addr,
                     (" reply-to:" + rt) if rt and rt != addr else "",
                     decode_header_str(h.get("Date", "")).strip()[:22],
-                    decode_header_str(h.get("Subject", "")).strip()[:80]))
+                    decode_header_str(h.get("Subject", "")).strip()[:70],
+                    header_signals(h)))
     return "\n".join(out)
 
 
