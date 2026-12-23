@@ -1,5 +1,5 @@
 {
-  "total_moved": 2779,
+  "total_moved": 2781,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -126,9 +126,9 @@
     "Broadway Direct": 12,
     "AMC Theatres promotions": 21,
     "Hilton Honors promotions": 31,
-    "Intro": 73,
+    "Intro": 74,
     "Kilo newsletter": 8,
-    "American Airlines AAdvantage promotions": 46,
+    "American Airlines AAdvantage promotions": 47,
     "Caesars Sportsbook promotions": 3,
     "DoorDash promotions": 15,
     "Mighty Quinn's BBQ": 11,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-15T20:40:13Z",
-      "moved": 1,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-15T21:10:19Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-23T22:08:55Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-23T21:38:49Z",
+  "last_run": "2026-12-23T22:08:55Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 3,
-  "last_moved": 0
+  "last_scanned": 4,
+  "last_moved": 2
 }
