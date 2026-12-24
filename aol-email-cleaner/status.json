@@ -1,5 +1,5 @@
 {
-  "total_moved": 2782,
+  "total_moved": 2784,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -64,7 +64,7 @@
     "Fake GEICO (khxbutton.com)": 1,
     "Fake Paramount+ (oneplaceforshopping.in)": 1,
     "Fake Healthcare.com Medicare (pervasionradiate.com)": 1,
-    "Facebook notifications (all except security/login codes)": 75,
+    "Facebook notifications (all except security/login codes)": 76,
     "Petco": 19,
     "Sender name is this mailbox's own name (scare-mail)": 4,
     "Petco (by name)": 4,
@@ -107,7 +107,7 @@
     "Pattern: sender name ends in '..' or '!!'": 43,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 16,
-    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 72,
+    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 73,
     "Pattern: sender name joins words with an underscore": 21,
     "Twisted Willow Wellness": 8,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 7,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-15T23:41:20Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-16T00:11:24Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-24T01:39:32Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-24T01:09:28Z",
+  "last_run": "2026-12-24T01:39:32Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 2,
-  "last_moved": 0
+  "last_moved": 2
 }
