@@ -1,9 +1,9 @@
 {
-  "total_moved": 2810,
+  "total_moved": 2811,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 438,
+    "The Economist Today": 439,
     "AI Automation Agency Hub (Skool)": 45,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-16T18:16:10Z",
-      "moved": 0,
-      "scanned": 1154,
-      "ok": true
-    },
     {
       "t": "2026-12-16T18:46:26Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 2,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-24T20:17:48Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-24T19:47:41Z",
+  "last_run": "2026-12-24T20:17:48Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 3,
-  "last_moved": 2
+  "last_scanned": 2,
+  "last_moved": 1
 }
