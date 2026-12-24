@@ -1,5 +1,5 @@
 {
-  "total_moved": 2815,
+  "total_moved": 2816,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -124,7 +124,7 @@
     "Throwaway junk domains (Dec 15 batch, from deleted mail)": 52,
     "Amazon 'We found something you might like'": 41,
     "Broadway Direct": 12,
-    "AMC Theatres promotions": 21,
+    "AMC Theatres promotions": 22,
     "Hilton Honors promotions": 31,
     "Intro": 75,
     "Kilo newsletter": 8,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-16T21:16:59Z",
-      "moved": 1,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-16T21:47:04Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 1150,
       "ok": true
+    },
+    {
+      "t": "2026-12-24T22:49:10Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-24T22:18:28Z",
+  "last_run": "2026-12-24T22:49:10Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1150,
-  "last_moved": 0
+  "last_scanned": 1,
+  "last_moved": 1
 }
