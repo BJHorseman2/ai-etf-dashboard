@@ -1,5 +1,5 @@
 {
-  "total_moved": 2801,
+  "total_moved": 2804,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -107,7 +107,7 @@
     "Pattern: sender name ends in '..' or '!!'": 44,
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 16,
-    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 78,
+    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 79,
     "Pattern: sender name joins words with an underscore": 22,
     "Twisted Willow Wellness": 8,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 7,
@@ -134,7 +134,7 @@
     "Mighty Quinn's BBQ": 11,
     "BE LOVE apparel": 8,
     "Booking.com campaigns": 12,
-    "Bezel watch emails": 121,
+    "Bezel watch emails": 122,
     "EveryWatch": 15,
     "Amazon Business promotions": 15,
     "Bloomberg subscription offers": 37,
@@ -144,17 +144,11 @@
     "Michael Burry (Substack)": 13,
     "The Pragmatic Engineer (Substack)": 10,
     "Structure: bounce address on a domain unrelated to the sender": 71,
-    "Structure: forged message ID (random letters on a made-up ending)": 30,
+    "Structure: forged message ID (random letters on a made-up ending)": 31,
     "Pattern: sender name ends with a word and a dot": 4,
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-16T15:15:22Z",
-      "moved": 2,
-      "scanned": 10,
-      "ok": true
-    },
     {
       "t": "2026-12-16T15:45:30Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 1,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-24T17:16:06Z",
+      "moved": 3,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-24T16:45:59Z",
+  "last_run": "2026-12-24T17:16:06Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 3,
-  "last_moved": 1
+  "last_moved": 3
 }
