@@ -1,5 +1,5 @@
 {
-  "total_moved": 2784,
+  "total_moved": 2786,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -122,7 +122,7 @@
     "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
     "Pattern: sender shows a name but no email address": 20,
     "Throwaway junk domains (Dec 15 batch, from deleted mail)": 52,
-    "Amazon 'We found something you might like'": 40,
+    "Amazon 'We found something you might like'": 41,
     "Broadway Direct": 12,
     "AMC Theatres promotions": 21,
     "Hilton Honors promotions": 31,
@@ -143,18 +143,12 @@
     "AlphaSignal": 25,
     "Michael Burry (Substack)": 13,
     "The Pragmatic Engineer (Substack)": 10,
-    "Structure: bounce address on a domain unrelated to the sender": 68,
+    "Structure: bounce address on a domain unrelated to the sender": 69,
     "Structure: forged message ID (random letters on a made-up ending)": 30,
     "Pattern: sender name ends with a word and a dot": 4,
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-16T01:11:33Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-16T01:41:37Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 1129,
       "ok": true
+    },
+    {
+      "t": "2026-12-24T02:40:46Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-24T02:09:57Z",
+  "last_run": "2026-12-24T02:40:46Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1129,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
