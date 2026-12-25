@@ -1,5 +1,5 @@
 {
-  "total_moved": 2826,
+  "total_moved": 2828,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -70,7 +70,7 @@
     "Petco (by name)": 4,
     "Amazon name from a non-Amazon domain": 7,
     "HomeWarranty spam (by name)": 5,
-    "Paramount name from a non-Paramount domain": 7,
+    "Paramount name from a non-Paramount domain": 8,
     "worldcartdirect.org spam (FI00RING Deal)": 9,
     "\"Flooring Deal\" spam (by name, lookalike-proof)": 2,
     "offersource.in spam (.Y\u00f3urC\u00e0r -- Insur\u00e1nc\u00e8.)": 9,
@@ -108,7 +108,7 @@
     "Pattern: sender name uses a zero in place of the letter O": 66,
     "Pattern: sender name starts with a dot or dash": 16,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 81,
-    "Pattern: sender name joins words with an underscore": 22,
+    "Pattern: sender name joins words with an underscore": 23,
     "Twisted Willow Wellness": 8,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 7,
     "Envato Market": 4,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-17T08:19:42Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-17T08:49:46Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-25T09:52:57Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-25T09:22:52Z",
+  "last_run": "2026-12-25T09:52:57Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
