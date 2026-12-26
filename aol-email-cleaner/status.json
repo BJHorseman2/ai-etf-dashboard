@@ -1,5 +1,5 @@
 {
-  "total_moved": 2863,
+  "total_moved": 2864,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -107,7 +107,7 @@
     "Pattern: sender name ends in '..' or '!!'": 45,
     "Pattern: sender name uses a zero in place of the letter O": 67,
     "Pattern: sender name starts with a dot or dash": 16,
-    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 83,
+    "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 84,
     "Pattern: sender name joins words with an underscore": 24,
     "Twisted Willow Wellness": 8,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 7,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-18T17:29:14Z",
-      "moved": 1,
-      "scanned": 3,
-      "ok": true
-    },
     {
       "t": "2026-12-18T17:59:19Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 2,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-26T16:04:56Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-26T15:34:48Z",
+  "last_run": "2026-12-26T16:04:56Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 3,
-  "last_moved": 2
+  "last_scanned": 2,
+  "last_moved": 1
 }
