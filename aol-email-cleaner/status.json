@@ -1,5 +1,5 @@
 {
-  "total_moved": 2855,
+  "total_moved": 2856,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -14,7 +14,7 @@
     "Discord": 49,
     "The Capitol Theatre": 5,
     "Yutori": 32,
-    "Acme Markets": 63,
+    "Acme Markets": 64,
     "Bloomingdale's Loyallist": 5,
     "SmartCartNow spam (LibertyRoofing, ReliefMD, ...)": 2,
     "Reddit": 39,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-18T11:57:37Z",
-      "moved": 1,
-      "scanned": 4,
-      "ok": true
-    },
     {
       "t": "2026-12-18T12:27:44Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-26T10:32:19Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-26T10:02:15Z",
+  "last_run": "2026-12-26T10:32:19Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 1,
+  "last_moved": 1
 }
