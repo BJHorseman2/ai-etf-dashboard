@@ -1,5 +1,5 @@
 {
-  "total_moved": 2870,
+  "total_moved": 2871,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -131,7 +131,7 @@
     "American Airlines AAdvantage promotions": 47,
     "Caesars Sportsbook promotions": 3,
     "DoorDash promotions": 16,
-    "Mighty Quinn's BBQ": 11,
+    "Mighty Quinn's BBQ": 12,
     "BE LOVE apparel": 9,
     "Booking.com campaigns": 12,
     "Bezel watch emails": 127,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-18T19:59:41Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-18T20:29:45Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 1,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-26T18:35:31Z",
+      "moved": 1,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-26T18:05:25Z",
+  "last_run": "2026-12-26T18:35:31Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 2,
+  "last_scanned": 3,
   "last_moved": 1
 }
