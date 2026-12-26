@@ -1,9 +1,9 @@
 {
-  "total_moved": 2867,
+  "total_moved": 2869,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 443,
+    "The Economist Today": 444,
     "AI Automation Agency Hub (Skool)": 45,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -116,7 +116,7 @@
     "Navien feedback survey (Birdeye)": 2,
     "Fake A.A.R.P. membership pitch (by name)": 2,
     "Zip-HUDHomes spam (by name)": 1,
-    "Pattern: capital I standing in for a lowercase L inside a word": 10,
+    "Pattern: capital I standing in for a lowercase L inside a word": 11,
     "Pattern: sender name ends with a full word and a dot": 10,
     "VehicleProtection / auto warranty spam (by name)": 1,
     "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-18T18:59:29Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-18T19:29:33Z",
       "moved": 2,
@@ -2548,9 +2542,15 @@
       "moved": 2,
       "scanned": 4,
       "ok": true
+    },
+    {
+      "t": "2026-12-26T17:35:17Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-26T17:05:09Z",
+  "last_run": "2026-12-26T17:35:17Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
