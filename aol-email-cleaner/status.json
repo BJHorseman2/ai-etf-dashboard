@@ -1,5 +1,5 @@
 {
-  "total_moved": 2861,
+  "total_moved": 2863,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -42,7 +42,7 @@
     "Fake State Farm (brand name from a non-State Farm domain)": 6,
     "BuyMoreStore spam (libertyroofing, ...)": 2,
     "Fake State Farm (dearhunk.com)": 1,
-    "Throwaway shop-domain spam (naming pattern)": 232,
+    "Throwaway shop-domain spam (naming pattern)": 233,
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
@@ -134,7 +134,7 @@
     "Mighty Quinn's BBQ": 11,
     "BE LOVE apparel": 9,
     "Booking.com campaigns": 12,
-    "Bezel watch emails": 126,
+    "Bezel watch emails": 127,
     "EveryWatch": 15,
     "Amazon Business promotions": 15,
     "Bloomberg subscription offers": 39,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-18T16:59:07Z",
-      "moved": 2,
-      "scanned": 5,
-      "ok": true
-    },
     {
       "t": "2026-12-18T17:29:14Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-26T15:34:48Z",
+      "moved": 2,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-26T15:04:44Z",
+  "last_run": "2026-12-26T15:34:48Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 2
 }
