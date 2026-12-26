@@ -1,9 +1,9 @@
 {
-  "total_moved": 2857,
+  "total_moved": 2860,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 442,
+    "The Economist Today": 443,
     "AI Automation Agency Hub (Skool)": 45,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -126,7 +126,7 @@
     "Broadway Direct": 12,
     "AMC Theatres promotions": 22,
     "Hilton Honors promotions": 31,
-    "Intro": 75,
+    "Intro": 76,
     "Kilo newsletter": 8,
     "American Airlines AAdvantage promotions": 47,
     "Caesars Sportsbook promotions": 3,
@@ -137,7 +137,7 @@
     "Bezel watch emails": 126,
     "EveryWatch": 15,
     "Amazon Business promotions": 15,
-    "Bloomberg subscription offers": 38,
+    "Bloomberg subscription offers": 39,
     "Hashtalk by Sankalp (Substack)": 2,
     "PieCaken Bakeshop": 2,
     "AlphaSignal": 27,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-18T14:58:08Z",
-      "moved": 1,
-      "scanned": 3,
-      "ok": true
-    },
     {
       "t": "2026-12-18T15:28:12Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-26T13:32:50Z",
+      "moved": 3,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-26T13:02:46Z",
+  "last_run": "2026-12-26T13:32:50Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 3
 }
