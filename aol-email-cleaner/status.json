@@ -1,9 +1,9 @@
 {
-  "total_moved": 2874,
+  "total_moved": 2876,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 446,
+    "The Economist Today": 447,
     "AI Automation Agency Hub (Skool)": 45,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -126,7 +126,7 @@
     "Broadway Direct": 12,
     "AMC Theatres promotions": 22,
     "Hilton Honors promotions": 31,
-    "Intro": 76,
+    "Intro": 77,
     "Kilo newsletter": 8,
     "American Airlines AAdvantage promotions": 47,
     "Caesars Sportsbook promotions": 3,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-19T14:35:16Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-19T15:05:21Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 0,
       "ok": true
+    },
+    {
+      "t": "2026-12-27T13:12:48Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-27T12:42:45Z",
+  "last_run": "2026-12-27T13:12:48Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 0,
-  "last_moved": 0
+  "last_scanned": 4,
+  "last_moved": 2
 }
