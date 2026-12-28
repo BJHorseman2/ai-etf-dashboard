@@ -1,5 +1,5 @@
 {
-  "total_moved": 2906,
+  "total_moved": 2908,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -64,7 +64,7 @@
     "Fake GEICO (khxbutton.com)": 1,
     "Fake Paramount+ (oneplaceforshopping.in)": 1,
     "Fake Healthcare.com Medicare (pervasionradiate.com)": 1,
-    "Facebook notifications (all except security/login codes)": 83,
+    "Facebook notifications (all except security/login codes)": 84,
     "Petco": 19,
     "Sender name is this mailbox's own name (scare-mail)": 5,
     "Petco (by name)": 4,
@@ -134,7 +134,7 @@
     "Mighty Quinn's BBQ": 12,
     "BE LOVE apparel": 9,
     "Booking.com campaigns": 12,
-    "Bezel watch emails": 129,
+    "Bezel watch emails": 130,
     "EveryWatch": 15,
     "Amazon Business promotions": 16,
     "Bloomberg subscription offers": 40,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-21T01:44:49Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-21T02:14:52Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 2,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-28T20:55:06Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-28T20:24:58Z",
+  "last_run": "2026-12-28T20:55:06Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 3,
+  "last_scanned": 2,
   "last_moved": 2
 }
