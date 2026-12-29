@@ -1,5 +1,5 @@
 {
-  "total_moved": 2917,
+  "total_moved": 2919,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -42,7 +42,7 @@
     "Fake State Farm (brand name from a non-State Farm domain)": 6,
     "BuyMoreStore spam (libertyroofing, ...)": 2,
     "Fake State Farm (dearhunk.com)": 1,
-    "Throwaway shop-domain spam (naming pattern)": 237,
+    "Throwaway shop-domain spam (naming pattern)": 238,
     "BuyHavenHub spam (HomeWarranty, MetalRoofing, ...)": 6,
     "GrandShopHub spam (SouthUniversity, ...)": 6,
     "Window Nation offers from a non-Window Nation domain": 6,
@@ -108,7 +108,7 @@
     "Pattern: sender name uses a zero in place of the letter O": 67,
     "Pattern: sender name starts with a dot or dash": 16,
     "Pattern: shop/home/deal-style domain on a throwaway ending (.info, .in, ...)": 84,
-    "Pattern: sender name joins words with an underscore": 25,
+    "Pattern: sender name joins words with an underscore": 26,
     "Twisted Willow Wellness": 8,
     "Pattern: a store's name used as the mailbox on an unrelated domain": 7,
     "Envato Market": 4,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-22T01:51:50Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-22T02:21:54Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 3,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2026-12-29T16:32:55Z",
+      "moved": 2,
+      "scanned": 6,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-29T16:02:47Z",
+  "last_run": "2026-12-29T16:32:55Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 3,
-  "last_moved": 3
+  "last_scanned": 6,
+  "last_moved": 2
 }
