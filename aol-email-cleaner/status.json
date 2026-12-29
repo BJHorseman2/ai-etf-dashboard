@@ -1,5 +1,5 @@
 {
-  "total_moved": 2911,
+  "total_moved": 2912,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -134,7 +134,7 @@
     "Mighty Quinn's BBQ": 12,
     "BE LOVE apparel": 9,
     "Booking.com campaigns": 12,
-    "Bezel watch emails": 131,
+    "Bezel watch emails": 132,
     "EveryWatch": 15,
     "Amazon Business promotions": 16,
     "Bloomberg subscription offers": 40,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-21T05:15:54Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-21T05:45:59Z",
       "moved": 0,
@@ -2548,9 +2542,15 @@
       "moved": 1,
       "scanned": 2,
       "ok": true
+    },
+    {
+      "t": "2026-12-29T00:26:57Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-28T23:56:51Z",
+  "last_run": "2026-12-29T00:26:57Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
