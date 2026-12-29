@@ -1,5 +1,5 @@
 {
-  "total_moved": 2930,
+  "total_moved": 2932,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -125,7 +125,7 @@
     "Amazon 'We found something you might like'": 44,
     "Broadway Direct": 12,
     "AMC Theatres promotions": 22,
-    "Hilton Honors promotions": 32,
+    "Hilton Honors promotions": 33,
     "Intro": 77,
     "Kilo newsletter": 8,
     "American Airlines AAdvantage promotions": 48,
@@ -137,7 +137,7 @@
     "Bezel watch emails": 133,
     "EveryWatch": 16,
     "Amazon Business promotions": 16,
-    "Bloomberg subscription offers": 40,
+    "Bloomberg subscription offers": 41,
     "Hashtalk by Sankalp (Substack)": 3,
     "PieCaken Bakeshop": 2,
     "AlphaSignal": 30,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-22T05:22:55Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-22T05:52:59Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 4,
       "scanned": 5,
       "ok": true
+    },
+    {
+      "t": "2026-12-29T20:04:38Z",
+      "moved": 2,
+      "scanned": 5,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-29T19:34:28Z",
+  "last_run": "2026-12-29T20:04:38Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 5,
-  "last_moved": 4
+  "last_moved": 2
 }
