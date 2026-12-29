@@ -1,5 +1,5 @@
 {
-  "total_moved": 2937,
+  "total_moved": 2938,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -144,17 +144,11 @@
     "Michael Burry (Substack)": 15,
     "The Pragmatic Engineer (Substack)": 10,
     "Structure: bounce address on a domain unrelated to the sender": 90,
-    "Structure: forged message ID (random letters on a made-up ending)": 40,
+    "Structure: forged message ID (random letters on a made-up ending)": 41,
     "Pattern: sender name ends with a word and a dot": 4,
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-22T06:53:09Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-22T07:23:14Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 1,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-12-29T21:35:02Z",
+      "moved": 1,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-29T21:04:56Z",
+  "last_run": "2026-12-29T21:35:02Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
+  "last_scanned": 2,
   "last_moved": 1
 }
