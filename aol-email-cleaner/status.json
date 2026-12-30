@@ -1,9 +1,9 @@
 {
-  "total_moved": 2951,
+  "total_moved": 2953,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
-    "The Economist Today": 454,
+    "The Economist Today": 455,
     "AI Automation Agency Hub (Skool)": 46,
     "Costa Dentistry": 4,
     "Fast5GInternet": 6,
@@ -144,17 +144,11 @@
     "Michael Burry (Substack)": 15,
     "The Pragmatic Engineer (Substack)": 11,
     "Structure: bounce address on a domain unrelated to the sender": 92,
-    "Structure: forged message ID (random letters on a made-up ending)": 44,
+    "Structure: forged message ID (random letters on a made-up ending)": 45,
     "Pattern: sender name ends with a word and a dot": 4,
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-23T02:29:02Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-23T02:59:06Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 1,
       "scanned": 7,
       "ok": true
+    },
+    {
+      "t": "2026-12-30T17:43:01Z",
+      "moved": 2,
+      "scanned": 4,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-30T17:12:54Z",
+  "last_run": "2026-12-30T17:43:01Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 7,
-  "last_moved": 1
+  "last_scanned": 4,
+  "last_moved": 2
 }
