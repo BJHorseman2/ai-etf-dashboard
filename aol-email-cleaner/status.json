@@ -1,5 +1,5 @@
 {
-  "total_moved": 2987,
+  "total_moved": 2990,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -11,7 +11,7 @@
     "Scott Galloway / Prof G Media": 14,
     "Rye Recreation (CommunityPass)": 99,
     "StubHub events": 101,
-    "Discord": 49,
+    "Discord": 50,
     "The Capitol Theatre": 5,
     "Yutori": 32,
     "Acme Markets": 66,
@@ -124,9 +124,9 @@
     "Throwaway junk domains (Dec 15 batch, from deleted mail)": 52,
     "Amazon 'We found something you might like'": 44,
     "Broadway Direct": 12,
-    "AMC Theatres promotions": 22,
+    "AMC Theatres promotions": 23,
     "Hilton Honors promotions": 34,
-    "Intro": 79,
+    "Intro": 80,
     "Kilo newsletter": 8,
     "American Airlines AAdvantage promotions": 50,
     "Caesars Sportsbook promotions": 3,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-24T07:11:54Z",
-      "moved": 0,
-      "scanned": 1133,
-      "ok": true
-    },
     {
       "t": "2026-12-24T07:42:48Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2026-12-31T22:26:00Z",
+      "moved": 3,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-31T21:55:56Z",
+  "last_run": "2026-12-31T22:26:00Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
-  "last_moved": 0
+  "last_scanned": 3,
+  "last_moved": 3
 }
