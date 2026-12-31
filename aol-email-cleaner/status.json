@@ -1,5 +1,5 @@
 {
-  "total_moved": 2970,
+  "total_moved": 2972,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -66,7 +66,7 @@
     "Fake Healthcare.com Medicare (pervasionradiate.com)": 1,
     "Facebook notifications (all except security/login codes)": 85,
     "Petco": 19,
-    "Sender name is this mailbox's own name (scare-mail)": 6,
+    "Sender name is this mailbox's own name (scare-mail)": 7,
     "Petco (by name)": 5,
     "Amazon name from a non-Amazon domain": 7,
     "HomeWarranty spam (by name)": 5,
@@ -136,7 +136,7 @@
     "Booking.com campaigns": 12,
     "Bezel watch emails": 137,
     "EveryWatch": 17,
-    "Amazon Business promotions": 16,
+    "Amazon Business promotions": 17,
     "Bloomberg subscription offers": 41,
     "Hashtalk by Sankalp (Substack)": 4,
     "PieCaken Bakeshop": 2,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-24T01:09:28Z",
-      "moved": 0,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-24T01:39:32Z",
       "moved": 2,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 1058,
       "ok": true
+    },
+    {
+      "t": "2026-12-31T15:53:05Z",
+      "moved": 2,
+      "scanned": 2,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-31T15:21:59Z",
+  "last_run": "2026-12-31T15:53:05Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1058,
-  "last_moved": 0
+  "last_scanned": 2,
+  "last_moved": 2
 }
