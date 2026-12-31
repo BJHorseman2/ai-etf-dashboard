@@ -1,5 +1,5 @@
 {
-  "total_moved": 2972,
+  "total_moved": 2976,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -116,7 +116,7 @@
     "Navien feedback survey (Birdeye)": 2,
     "Fake A.A.R.P. membership pitch (by name)": 2,
     "Zip-HUDHomes spam (by name)": 1,
-    "Pattern: capital I standing in for a lowercase L inside a word": 11,
+    "Pattern: capital I standing in for a lowercase L inside a word": 12,
     "Pattern: sender name ends with a full word and a dot": 10,
     "VehicleProtection / auto warranty spam (by name)": 1,
     "Pattern: lowercase L standing in for a capital I in an all-caps word": 3,
@@ -134,7 +134,7 @@
     "Mighty Quinn's BBQ": 13,
     "BE LOVE apparel": 9,
     "Booking.com campaigns": 12,
-    "Bezel watch emails": 137,
+    "Bezel watch emails": 138,
     "EveryWatch": 17,
     "Amazon Business promotions": 17,
     "Bloomberg subscription offers": 41,
@@ -144,17 +144,11 @@
     "Michael Burry (Substack)": 15,
     "The Pragmatic Engineer (Substack)": 11,
     "Structure: bounce address on a domain unrelated to the sender": 97,
-    "Structure: forged message ID (random letters on a made-up ending)": 45,
+    "Structure: forged message ID (random letters on a made-up ending)": 47,
     "Pattern: sender name ends with a word and a dot": 4,
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-24T02:09:39Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
     {
       "t": "2026-12-24T02:09:57Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 4,
       "ok": true
+    },
+    {
+      "t": "2026-12-31T16:53:17Z",
+      "moved": 4,
+      "scanned": 6,
+      "ok": true
     }
   ],
-  "last_run": "2026-12-31T16:23:12Z",
+  "last_run": "2026-12-31T16:53:17Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 4,
-  "last_moved": 0
+  "last_scanned": 6,
+  "last_moved": 4
 }
