@@ -1,5 +1,5 @@
 {
-  "total_moved": 3008,
+  "total_moved": 3009,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -11,7 +11,7 @@
     "Scott Galloway / Prof G Media": 14,
     "Rye Recreation (CommunityPass)": 99,
     "StubHub events": 101,
-    "Discord": 50,
+    "Discord": 51,
     "The Capitol Theatre": 5,
     "Yutori": 32,
     "Acme Markets": 66,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-25T03:50:43Z",
-      "moved": 2,
-      "scanned": 2,
-      "ok": true
-    },
     {
       "t": "2026-12-25T04:20:50Z",
       "moved": 1,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 3,
       "ok": true
+    },
+    {
+      "t": "2027-01-01T23:04:32Z",
+      "moved": 1,
+      "scanned": 3,
+      "ok": true
     }
   ],
-  "last_run": "2027-01-01T22:34:28Z",
+  "last_run": "2027-01-01T23:04:32Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 3,
-  "last_moved": 0
+  "last_moved": 1
 }
