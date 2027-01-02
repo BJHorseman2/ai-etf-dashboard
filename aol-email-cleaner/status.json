@@ -1,5 +1,5 @@
 {
-  "total_moved": 3010,
+  "total_moved": 3011,
   "totals_by_rule": {
     "The Prof G Pod": 19,
     "NBA Top Shot": 112,
@@ -103,7 +103,7 @@
     "Fake order receipt (Linda Palladino)": 1,
     "Fake Sephora Cyber Week (name from a domain it does not own)": 1,
     "Fake EmpireToday flooring (joined-up name)": 3,
-    "Upwork": 24,
+    "Upwork": 25,
     "Pattern: sender name ends in '..' or '!!'": 49,
     "Pattern: sender name uses a zero in place of the letter O": 68,
     "Pattern: sender name starts with a dot or dash": 16,
@@ -149,12 +149,6 @@
     "Affiliate-offer senders (Dec 23 batch)": 2
   },
   "history": [
-    {
-      "t": "2026-12-25T07:21:22Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
     {
       "t": "2026-12-25T07:51:27Z",
       "moved": 0,
@@ -2548,12 +2542,18 @@
       "moved": 0,
       "scanned": 1,
       "ok": true
+    },
+    {
+      "t": "2027-01-02T05:06:44Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
     }
   ],
-  "last_run": "2027-01-02T04:36:40Z",
+  "last_run": "2027-01-02T05:06:44Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
   "last_scanned": 1,
-  "last_moved": 0
+  "last_moved": 1
 }
