@@ -150,6 +150,36 @@
   },
   "history": [
     {
+      "t": "2026-12-25T05:21:03Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
+      "t": "2026-12-25T05:51:07Z",
+      "moved": 1,
+      "scanned": 1,
+      "ok": true
+    },
+    {
+      "t": "2026-12-25T06:21:14Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
+      "t": "2026-12-25T06:51:18Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
+      "t": "2026-12-25T07:21:22Z",
+      "moved": 0,
+      "scanned": 0,
+      "ok": true
+    },
+    {
       "t": "2026-12-25T07:51:27Z",
       "moved": 0,
       "scanned": 0,
@@ -2514,46 +2544,16 @@
       "ok": true
     },
     {
-      "t": "2027-01-02T00:04:42Z",
+      "t": "2027-01-02T02:35:30Z",
       "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
-    {
-      "t": "2027-01-02T00:34:46Z",
-      "moved": 0,
-      "scanned": 1,
-      "ok": true
-    },
-    {
-      "t": "2027-01-02T01:04:50Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
-    {
-      "t": "2027-01-02T01:34:54Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
-    {
-      "t": "2027-01-02T02:04:58Z",
-      "moved": 0,
-      "scanned": 0,
-      "ok": true
-    },
-    {
-      "t": "2027-01-02T02:35:02Z",
-      "moved": 1,
-      "scanned": 1,
+      "scanned": 1002,
       "ok": true
     }
   ],
-  "last_run": "2027-01-02T02:35:02Z",
+  "last_run": "2027-01-02T02:35:30Z",
   "last_mode": "run",
   "last_ok": true,
   "last_error": null,
-  "last_scanned": 1,
-  "last_moved": 1
+  "last_scanned": 1002,
+  "last_moved": 0
 }
